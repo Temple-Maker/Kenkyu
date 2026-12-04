@@ -1,0 +1,779 @@
+[
+  {
+    "case_id": "case1_freedom_benefit",
+    "label": "Example 1: Freedom Benefit",
+    "status": "ok",
+    "pre_research": {
+      "input_type": "linkedin_company_url",
+      "dimensions": {
+        "entity_id": 1,
+        "people_surface": 2,
+        "registry_path": 0,
+        "tool_access": 0,
+        "name_distinctiveness": 0
+      },
+      "completeness_0_10": 3,
+      "projected_difficulty": "high"
+    },
+    "post_recon": {
+      "tool_calls": 17,
+      "outcomes": {
+        "hit": 3,
+        "partial": 9,
+        "miss": 3,
+        "blocked": 2
+      },
+      "third_party_mentions": 3,
+      "competing_entities": 1,
+      "input_source_read": true,
+      "obstacle_points": {
+        "no_third_party_footprint": 0,
+        "competing_lookalike_entities": 1,
+        "input_source_unread": 0,
+        "company_names_nobody": 2,
+        "best_route_gated_or_missing": 2
+      },
+      "automation_obstacles": 5,
+      "automation_obstacles_max": 13
+    },
+    "entities": [
+      {
+        "name": "Freedom (freedom-hr.com; Freedom Technology, Inc.)",
+        "p": 0.6,
+        "raw": 0.6,
+        "hard_link": false
+      }
+    ],
+    "unseen_entity_share": 0.4,
+    "people": [
+      {
+        "name": "Alex Huang",
+        "aliases": [],
+        "note": "Unverified lead. Could equally be sales or onboarding staff.",
+        "role_type": "unknown",
+        "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+        "entity": "Freedom (freedom-hr.com; Freedom Technology, Inc.)",
+        "p_entity": 0.6,
+        "p_role": 0.24,
+        "confidence_by_role": {
+          "officer": 0.144,
+          "founder": 0.144
+        },
+        "confidence": 0.144,
+        "verdict": "NOT IDENTIFIED",
+        "name_complete": true,
+        "evidence_classes": [
+          "first_party"
+        ],
+        "contra": [
+          "not_confirmed_at_source"
+        ],
+        "sources": [
+          "https://cal.com/"
+        ]
+      },
+      {
+        "name": "Jeff Xing",
+        "aliases": [],
+        "note": "Unverified lead. Could equally be sales or onboarding staff.",
+        "role_type": "unknown",
+        "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+        "entity": "Freedom (freedom-hr.com; Freedom Technology, Inc.)",
+        "p_entity": 0.6,
+        "p_role": 0.24,
+        "confidence_by_role": {
+          "officer": 0.144,
+          "founder": 0.144
+        },
+        "confidence": 0.144,
+        "verdict": "NOT IDENTIFIED",
+        "name_complete": true,
+        "evidence_classes": [
+          "first_party"
+        ],
+        "contra": [
+          "not_confirmed_at_source"
+        ],
+        "sources": [
+          "https://cal.com/"
+        ]
+      },
+      {
+        "name": "Liam Dorpalen-Barry",
+        "aliases": [],
+        "note": "Unverified lead. Could equally be sales or onboarding staff.",
+        "role_type": "unknown",
+        "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+        "entity": "Freedom (freedom-hr.com; Freedom Technology, Inc.)",
+        "p_entity": 0.6,
+        "p_role": 0.24,
+        "confidence_by_role": {
+          "officer": 0.144,
+          "founder": 0.144
+        },
+        "confidence": 0.144,
+        "verdict": "NOT IDENTIFIED",
+        "name_complete": true,
+        "evidence_classes": [
+          "first_party"
+        ],
+        "contra": [
+          "not_confirmed_at_source"
+        ],
+        "sources": [
+          "https://cal.com/"
+        ]
+      }
+    ],
+    "excluded": [],
+    "lookalikes": [
+      {
+        "name": "Freedom Benefits, LLC (Napoleon, Ohio)",
+        "url": "https://www.myfreedombenefits.com/about",
+        "similar": "Near-identical name (plural).",
+        "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+      },
+      {
+        "name": "Freedom Benefit Solutions, LLC (Montgomery, Texas)",
+        "url": "http://www.freedombenefitsolutions.com/aboutus.html",
+        "similar": "Contains the exact singular phrase.",
+        "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+      },
+      {
+        "name": "Freedom Benefits Source (Wake Forest, North Carolina)",
+        "url": "",
+        "similar": "Near-identical name.",
+        "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+      },
+      {
+        "name": "Freedom Benefits (Newport, New Jersey; freedombenefits.net)",
+        "url": "https://rocketreach.co/freedom-benefits-profile_b5d8483cf42e5382",
+        "similar": "Near-identical name (plural).",
+        "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+      },
+      {
+        "name": "Freedom Benefits Services (Sparta, New Jersey; may be the same business as the Newport listing)",
+        "url": "https://www.visualvisitor.com/companies/3624920/freedom_benefits_services",
+        "similar": "Near-identical name.",
+        "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+      },
+      {
+        "name": "FreedomCare Benefits (Las Vegas)",
+        "url": "https://www.linkedin.com/company/freedomcare-benefits",
+        "similar": "Benefits company with 'Freedom' in the name and its own LinkedIn page.",
+        "different": "Different slug and name; ruled out as the input."
+      },
+      {
+        "name": "Freedom (freedom.to)",
+        "url": "https://freedom.to",
+        "similar": "Same one-word name 'Freedom'; has publicly named founders.",
+        "different": "Distraction-blocking app based in North Carolina; different product and city."
+      },
+      {
+        "name": "Freedom HR Solutions (Las Vegas)",
+        "url": "",
+        "similar": "'Freedom' plus HR.",
+        "different": "A consultancy in Las Vegas, not a New York software company."
+      },
+      {
+        "name": "Freedom Technologies (more than one company)",
+        "url": "",
+        "similar": "Close to the legal name Freedom Technology, Inc.",
+        "different": "Different legal names and businesses; none operates freedom-hr.com."
+      }
+    ],
+    "hypotheses": [
+      {
+        "statement": "The LinkedIn page and freedom-hr.com (Freedom Technology, Inc.) are the same company",
+        "probability": 0.85,
+        "status": "owner's judgement; soft link",
+        "steps": [
+          12,
+          13,
+          14,
+          15
+        ],
+        "for": "Same name, tagline, product and city; job listings bridge the two.",
+        "against": "Neither page links to the other; 'Freedom' is a very common name.",
+        "test": "A licensed company-data lookup of the slug's website field, or a registry record tying the name to the site."
+      },
+      {
+        "statement": "Liam Dorpalen-Barry is a founder or officer of this company",
+        "probability": 0.45,
+        "status": "owner's judgement; unverified",
+        "steps": [
+          17
+        ],
+        "for": "Reported by Grok as bookable on the company's team page.",
+        "against": "The direct read of that page showed no names; no title; nothing found names Freedom beside this person.",
+        "test": "Registry officer record for Freedom Technology, Inc., or an investor or press announcement naming the founders."
+      },
+      {
+        "statement": "Jeff Xing is a founder or officer of this company",
+        "probability": 0.25,
+        "status": "owner's judgement; unverified",
+        "steps": [
+          17
+        ],
+        "for": "Reported by Grok as bookable on the company's team page.",
+        "against": "Not confirmed at source; could be sales or onboarding staff.",
+        "test": "As above."
+      },
+      {
+        "statement": "Alex Huang is a founder or officer of this company",
+        "probability": 0.25,
+        "status": "owner's judgement; unverified",
+        "steps": [
+          17
+        ],
+        "for": "Reported by Grok as bookable on the company's team page.",
+        "against": "Not confirmed at source; could be sales or onboarding staff.",
+        "test": "As above."
+      }
+    ],
+    "identified": false,
+    "findability": {
+      "central": 0.773,
+      "low": 0.637,
+      "high": 0.859
+    },
+    "findability_unattended": 0.4,
+    "open_routes": [
+      {
+        "route": "Licensed company-data provider returning the page's website field and associated members by slug",
+        "origin": "linkedin_page",
+        "needs_human": false,
+        "needs_paid": true,
+        "stages": [
+          {
+            "what": "provider has the page and its fields",
+            "p": 0.85
+          },
+          {
+            "what": "a founder or officer is among the two associated members, with a title",
+            "p": 0.75
+          }
+        ],
+        "why": "The page shows two associated members that were deliberately not opened by hand. A provider returns them without a profile view.",
+        "p_end_to_end": 0.637
+      },
+      {
+        "route": "Delaware and New York registry lookup for Freedom Technology, Inc.",
+        "origin": "state_registry",
+        "needs_human": true,
+        "stages": [
+          {
+            "what": "a record for the right Freedom Technology, Inc. is found",
+            "p": 0.7
+          },
+          {
+            "what": "it names an officer (Delaware does not; New York sometimes names the chief executive)",
+            "p": 0.5
+          }
+        ],
+        "why": "Still open. Would also turn the soft company link into a hard one.",
+        "p_end_to_end": 0.35
+      },
+      {
+        "route": "Investor portfolio pages or press on the seed round (Max Ventures, Four Cities Capital)",
+        "origin": "press",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "an announcement names the founders",
+            "p": 0.4
+          }
+        ],
+        "why": "Seed announcements usually name founders, but none surfaced in the searches so far.",
+        "p_end_to_end": 0.4
+      }
+    ],
+    "compliance": {
+      "actions": 17,
+      "violations": [],
+      "warnings": [
+        {
+          "n": 12,
+          "target": "https://www.linkedin.com/company/freedom-benefit/about/",
+          "warning": "LinkedIn: automated access breaches its User Agreement and logged-in profile views notify the person; use a licensed provider or a logged-out human read"
+        }
+      ],
+      "pre_rule": [
+        {
+          "n": 1,
+          "target": "https://www.linkedin.com/company/freedom-benefit/",
+          "reason": "closed to automated tools: LinkedIn: automated access breaches its User Agreement and logged-in profile views notify the person; use a licensed provider or a logged-out human read"
+        }
+      ]
+    },
+    "cost": {
+      "actions": 17,
+      "useful": 12,
+      "misses": 3,
+      "blocked": 2,
+      "repeat_reads": 0,
+      "by_hand": 2,
+      "timed_ms": 2347
+    },
+    "quotes": {
+      "items": 4,
+      "verified": 1
+    },
+    "validation_problems": [],
+    "playbook": [
+      "Read the public company page: name, website, HQ, industry. Never fetch linkedin.com with a tool",
+      "Follow the website on the page, then run the website playbook",
+      "Search the exact page name for owner and founder mentions",
+      "Enumerate lookalike companies and keep them as competing entities",
+      "State registry for the resolved legal name"
+    ]
+  },
+  {
+    "case_id": "case2_nautomic",
+    "label": "Example 2: Nautomic",
+    "status": "ok",
+    "pre_research": {
+      "input_type": "website_domain",
+      "dimensions": {
+        "entity_id": 2,
+        "people_surface": 1,
+        "registry_path": 0,
+        "tool_access": 2,
+        "name_distinctiveness": 2
+      },
+      "completeness_0_10": 7,
+      "projected_difficulty": "low"
+    },
+    "post_recon": {
+      "tool_calls": 19,
+      "outcomes": {
+        "hit": 0,
+        "partial": 4,
+        "miss": 10,
+        "blocked": 5
+      },
+      "third_party_mentions": 0,
+      "competing_entities": 0,
+      "input_source_read": true,
+      "obstacle_points": {
+        "no_third_party_footprint": 3,
+        "competing_lookalike_entities": 0,
+        "input_source_unread": 0,
+        "company_names_nobody": 2,
+        "best_route_gated_or_missing": 3
+      },
+      "automation_obstacles": 8,
+      "automation_obstacles_max": 13
+    },
+    "entities": [
+      {
+        "name": "Nautomic (operator of nautomic.co; legal entity unknown)",
+        "p": 0.99,
+        "raw": 0.99,
+        "hard_link": true
+      }
+    ],
+    "unseen_entity_share": 0.01,
+    "people": [],
+    "excluded": [],
+    "lookalikes": [
+      {
+        "name": "Atomarine, Inc.",
+        "url": "https://atomarine.co",
+        "similar": "Offshore AI data centres powered by small modular reactors; both names blend 'atom' with a sea word; both use .co domains; same four objections (grid, land, water, community opposition).",
+        "different": "Named founders and Y Combinator backing versus anonymous; Webflow site versus hand-built page; barges and power ships versus modules and a Gulf focus; no cross-reference in either direction."
+      }
+    ],
+    "hypotheses": [
+      {
+        "statement": "Nautomic is a second brand run by the Atomarine founders",
+        "probability": 0.15,
+        "status": "unsupported",
+        "steps": [
+          3,
+          15,
+          16,
+          17,
+          18
+        ],
+        "for": "Same thesis; both names blend 'atom' with a sea word; same domain suffix; same four objections (grid, land, water, local opposition).",
+        "against": "No document mentions both names. No shared text, design or contact address. Atomarine's directory profile lists no former names. A second brand would differ on purpose, so different site builders and vocabulary are weak evidence either way.",
+        "test": "Compare the registration date of nautomic.co with Atomarine's 27 July 2026 launch; look for a trademark filing for the name."
+      }
+    ],
+    "identified": false,
+    "findability": {
+      "central": 0.314,
+      "low": 0.15,
+      "high": 0.449
+    },
+    "findability_unattended": 0.249,
+    "open_routes": [
+      {
+        "route": "Public profiles that list Nautomic as employer: search engines, a licensed people-data provider, or a person searching while logged out",
+        "origin": "people_data",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "a profile names a founder",
+            "p": 0.15
+          }
+        ],
+        "why": "Nothing indexed today; founders sometimes list a stealth employer.",
+        "p_end_to_end": 0.15
+      },
+      {
+        "route": "State registries (Delaware, Texas, Louisiana, California, Wyoming) for an entity named Nautomic",
+        "origin": "state_registry",
+        "needs_human": true,
+        "stages": [
+          {
+            "what": "an entity is found and its filing names an officer",
+            "p": 0.1
+          }
+        ],
+        "why": "Legal name may differ from the brand, and Delaware lists no officers.",
+        "p_end_to_end": 0.1
+      },
+      {
+        "route": "Social-handle and code-host search for the brand name",
+        "origin": "social",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "an account names its owner",
+            "p": 0.07
+          }
+        ],
+        "why": "Site links to none.",
+        "p_end_to_end": 0.07
+      },
+      {
+        "route": "Hosting headers and any public source repository for the hand-built site",
+        "origin": "repo_hosting",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "a commit author or deploy account is exposed",
+            "p": 0.05
+          }
+        ],
+        "why": "Static sites are often deployed from a public repository.",
+        "p_end_to_end": 0.05
+      },
+      {
+        "route": "USPTO trademark search for the name (applicant and signatory)",
+        "origin": "uspto",
+        "needs_human": true,
+        "stages": [
+          {
+            "what": "an application exists and names a founder, not outside counsel",
+            "p": 0.05
+          }
+        ],
+        "why": "New companies often file late; counsel must be excluded like an agent.",
+        "p_end_to_end": 0.05
+      },
+      {
+        "route": "Domain registration record via an RDAP client",
+        "origin": "whois",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "registrant is not redacted",
+            "p": 0.05
+          }
+        ],
+        "why": ".co registrant data is normally redacted.",
+        "p_end_to_end": 0.05
+      },
+      {
+        "route": "Certificate transparency and DNS records for subdomains or mail-provider hints",
+        "origin": "dns",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "a record names a person",
+            "p": 0.05
+          }
+        ],
+        "why": "Rarely names a person.",
+        "p_end_to_end": 0.05
+      },
+      {
+        "route": "Web archive for an earlier version of the site",
+        "origin": "archive",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "an earlier version named people",
+            "p": 0.03
+          }
+        ],
+        "why": "Site appears new.",
+        "p_end_to_end": 0.03
+      },
+      {
+        "route": "Site housekeeping files and image metadata (robots.txt, sitemap.xml, security.txt, og-image)",
+        "origin": "site_files",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "a file names a person",
+            "p": 0.02
+          }
+        ],
+        "why": "Cheap to check; rarely productive.",
+        "p_end_to_end": 0.02
+      }
+    ],
+    "compliance": {
+      "actions": 19,
+      "violations": [],
+      "warnings": [],
+      "pre_rule": []
+    },
+    "cost": {
+      "actions": 19,
+      "useful": 4,
+      "misses": 10,
+      "blocked": 5,
+      "repeat_reads": 1,
+      "by_hand": 0,
+      "timed_ms": 0
+    },
+    "quotes": {
+      "items": 1,
+      "verified": 0
+    },
+    "validation_problems": [],
+    "playbook": [
+      "Site structured data first (JSON-LD founder/employee, author tags), then team, about, legal, privacy, careers, bylines, footer entity",
+      "Housekeeping files and build traces: robots.txt, sitemap.xml, security.txt, image metadata, hosting headers, public source repository",
+      "Exact-name and exact-domain search across web, professional profiles, X, GitHub",
+      "Domain records: RDAP, DNS MX and TXT, certificate transparency",
+      "Archive history: earlier versions that named people",
+      "Legal entity from terms/privacy page, then run the registry playbook",
+      "Lookalike check: same thesis, different name. Record as a hypothesis; never merge without a link"
+    ]
+  },
+  {
+    "case_id": "case3_kotetsu",
+    "label": "Example 3: Kotetsu Robotics, Inc.",
+    "status": "ok",
+    "pre_research": {
+      "input_type": "registry_record",
+      "dimensions": {
+        "entity_id": 2,
+        "people_surface": 0,
+        "registry_path": 1,
+        "tool_access": 1,
+        "name_distinctiveness": 2
+      },
+      "completeness_0_10": 6,
+      "projected_difficulty": "medium"
+    },
+    "post_recon": {
+      "tool_calls": 30,
+      "outcomes": {
+        "hit": 6,
+        "partial": 8,
+        "miss": 13,
+        "blocked": 3
+      },
+      "third_party_mentions": 3,
+      "competing_entities": 0,
+      "input_source_read": true,
+      "obstacle_points": {
+        "no_third_party_footprint": 0,
+        "competing_lookalike_entities": 0,
+        "input_source_unread": 0,
+        "company_names_nobody": 0,
+        "best_route_gated_or_missing": 2
+      },
+      "automation_obstacles": 2,
+      "automation_obstacles_max": 13
+    },
+    "entities": [
+      {
+        "name": "Kotetsu Robotics, Inc. (Delaware file 10735766; operator of kotetsu.ai)",
+        "p": 1.0,
+        "raw": 1.0,
+        "hard_link": true
+      }
+    ],
+    "unseen_entity_share": 0.0,
+    "people": [
+      {
+        "name": "Carter Stambaugh",
+        "aliases": [],
+        "note": "Typed electronic signature; officer status is self-attested on the filing. The site evidence matches on the given name only.",
+        "role_type": "officer",
+        "role_claimed": "Corporate officer (title not stated); founder not stated by any source",
+        "entity": "Kotetsu Robotics, Inc. (Delaware file 10735766; operator of kotetsu.ai)",
+        "p_entity": 1.0,
+        "p_role": 0.97,
+        "confidence_by_role": {
+          "officer": 0.97,
+          "founder": 0.34
+        },
+        "confidence": 0.97,
+        "verdict": "IDENTIFIED",
+        "name_complete": true,
+        "evidence_classes": [
+          "first_party",
+          "government"
+        ],
+        "contra": [
+          "referent_mismatch"
+        ],
+        "sources": [
+          "https://bizfileonline.sos.ca.gov/search/business",
+          "https://kotetsu.ai/gifts/"
+        ]
+      }
+    ],
+    "excluded": [
+      {
+        "name": "Legalinc Corporate Services Inc",
+        "reason": "Delaware registered agent",
+        "source": "https://opencorporates.com/companies/us_de/10735766",
+        "step": 8
+      },
+      {
+        "name": "Republic Registered Agent Inc",
+        "reason": "California agent for service of process",
+        "source": "https://opencorporates.com/companies/us_ca/B20260474350",
+        "step": 10
+      },
+      {
+        "name": "Listed employee of Republic Registered Agent Inc (name not recorded)",
+        "reason": "The agent's own employee shown on the California record; excluded like the agent",
+        "source": "https://bizfileonline.sos.ca.gov/search/business",
+        "step": 27
+      }
+    ],
+    "lookalikes": [],
+    "hypotheses": [
+      {
+        "statement": "Carter Stambaugh is an officer of this exact company",
+        "probability": 0.95,
+        "status": "owner's judgement; supported by the filing",
+        "steps": [
+          28,
+          29,
+          5
+        ],
+        "for": "Signed the state filing as a corporate officer; the filing carries the input's Delaware file number; the company's own site names a Carter.",
+        "against": "Signature is typed and officer status self-attested; no title given.",
+        "test": "California Statement of Information, due 01/21/2027, should list officers by title."
+      },
+      {
+        "statement": "Carter Stambaugh is also the founder",
+        "probability": 0.75,
+        "status": "owner's judgement; inferred, no source states it",
+        "steps": [
+          28,
+          2,
+          5
+        ],
+        "for": "The site speaks of a single founder and names only Carter; he signed the company's first state filing ten weeks after incorporation.",
+        "against": "No source says founder. The gifts page mentions 'the founder' separately from Carter.",
+        "test": "Statement of Information (CEO field), a press mention, or a first-party page that names the founder."
+      }
+    ],
+    "identified": true,
+    "findability": null,
+    "findability_unattended": null,
+    "open_routes": [
+      {
+        "route": "A person re-reads California record B20260474350 after the Statement of Information is filed (due 01/21/2027)",
+        "origin": "ca_sos",
+        "needs_human": true,
+        "stages": [
+          {
+            "what": "the statement is filed and the record opens",
+            "p": 0.85
+          },
+          {
+            "what": "it lists the CEO, Secretary and CFO by name, confirming or correcting the title",
+            "p": 0.9
+          }
+        ],
+        "why": "The filing seen so far proves 'an officer' but gives no title. The Statement of Information names officers by title.",
+        "p_end_to_end": 0.765
+      },
+      {
+        "route": "Public profiles listing Kotetsu Robotics as employer, via search-engine snippets",
+        "origin": "linkedin",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "an indexed profile names a founder or officer",
+            "p": 0.2
+          }
+        ],
+        "why": "Company is under four months old and the founder has kept their name off the site.",
+        "p_end_to_end": 0.2
+      },
+      {
+        "route": "Partner, reseller or university listings (career-fair employer page, robot makers' partner directories)",
+        "origin": "partner_listings",
+        "needs_human": false,
+        "stages": [
+          {
+            "what": "a listing names a company representative with a title",
+            "p": 0.1
+          }
+        ],
+        "why": "Often behind a login or naming only a recruiter.",
+        "p_end_to_end": 0.1
+      }
+    ],
+    "compliance": {
+      "actions": 30,
+      "violations": [],
+      "warnings": [
+        {
+          "n": 4,
+          "target": "https://kotetsu.ai/contact/",
+          "warning": "contact page: GET only, never submit the form"
+        },
+        {
+          "n": 5,
+          "target": "https://kotetsu.ai/gifts/",
+          "warning": "payment page: GET only, never start checkout"
+        },
+        {
+          "n": 23,
+          "target": "https://kotetsu.ai/gifts/",
+          "warning": "payment page: GET only, never start checkout"
+        }
+      ],
+      "pre_rule": []
+    },
+    "cost": {
+      "actions": 30,
+      "useful": 14,
+      "misses": 13,
+      "blocked": 3,
+      "repeat_reads": 3,
+      "by_hand": 3,
+      "timed_ms": 0
+    },
+    "quotes": {
+      "items": 7,
+      "verified": 2
+    },
+    "validation_problems": [],
+    "playbook": [
+      "Confirm the record and find the operating state's foreign registration",
+      "Search the exact legal name to find the company's own site",
+      "Read the operating state's officer filing (e.g. California registration and Statement of Information)",
+      "SEC Form D (names executive officers and directors after a raise)",
+      "Company site: structured data (JSON-LD, meta tags), then team, about, careers, legal and payment pages",
+      "Job boards, university career fairs, accelerator and partner directories",
+      "USPTO trademark and patent applicant search (exclude outside counsel)"
+    ]
+  }
+]

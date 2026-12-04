@@ -1,0 +1,14 @@
+{
+ "https://freedom-hr.com/": {
+  "bytes": 21503,
+  "etag": null,
+  "final_url": "https://freedom-hr.com/",
+  "sha256": "ceb46acfae4dd70fc79b510f9e926104d493edcf0ea10cb5de08e3e888812c94"
+ },
+ "https://freedom-hr.com/terms-of-service": {
+  "bytes": 28681,
+  "etag": null,
+  "final_url": "https://freedom-hr.com/terms-of-service",
+  "sha256": "04a652ae82ed2406169c1640ae362e7f3716dd362c71d0a5fb3b1a6c20c0954e"
+ }
+}

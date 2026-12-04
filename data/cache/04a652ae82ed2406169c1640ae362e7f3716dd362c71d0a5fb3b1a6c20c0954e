@@ -1,0 +1,516 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Terms of Service | Freedom</title><meta name="description" content="Read the Terms of Service for Freedom Technology’s payroll, benefits, and HR platform, including account access, fees, and customer responsibilities."><link rel="canonical" href="https://freedom-hr.com/terms-of-service"><meta name="robots" content="index, follow, max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="Freedom"><meta property="og:title" content="Terms of Service | Freedom"><meta property="og:description" content="Read the Terms of Service for Freedom Technology’s payroll, benefits, and HR platform, including account access, fees, and customer responsibilities."><meta property="og:url" content="https://freedom-hr.com/terms-of-service"><meta property="og:image" content="https://freedom-hr.com/images/social-preview.png"><meta property="og:image:alt" content="Freedom — hire, pay and insure your team for free"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Terms of Service | Freedom"><meta name="twitter:description" content="Read the Terms of Service for Freedom Technology’s payroll, benefits, and HR platform, including account access, fees, and customer responsibilities."><meta name="twitter:image" content="https://freedom-hr.com/images/social-preview.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="preload" href="/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin><script type="module">var e={origin:`https://freedom-hr.com`,login:`https://app.freedom-hr.com/`,createAccount:`https://app.freedom-hr.com/create-account`,bookDemo:`https://freedom-hr.com/book-demo`,scheduler:`https://cal.com/team/freedom/demo`,title:`Freedom — Free Payroll & HR for Businesses`,description:`Free payroll and HR software for businesses. Automate payroll, tax filings, benefits, and compliance with Freedom. Get started with a free account.`};function t(){if(location.hostname!==`freedom-hr.com`)return;let t=window,n=t.dataLayer??=[];function r(...e){n.push(arguments)}t.gtag=r,r(`js`,new Date),r(`config`,`G-Z9K858ELDH`,{cookie_domain:`freedom-hr.com`});let i=document.createElement(`script`);if(i.async=!0,i.src=`https://www.googletagmanager.com/gtag/js?id=G-Z9K858ELDH`,document.head.appendChild(i),document.querySelector(`meta[name="hubspot"]`)){let e=document.createElement(`script`);e.id=`hs-script-loader`,e.async=!0,e.src=`https://js-na2.hs-scripts.com/248214981.js`,document.head.appendChild(e)}let a=new Map([[e.createAccount,`signup_click`],[e.bookDemo,`demo_click`]]);document.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`a[data-cta-location]`);if(!t)return;let n=new URL(t.href),i=a.get(n.origin+n.pathname);i&&r(`event`,i,{cta_location:t.dataset.ctaLocation})})}t();var n={gclid:200,gbraid:200,wbraid:200,utm_source:100,utm_medium:100,utm_campaign:100,utm_term:100,utm_content:100},r=500,i=500,a=`fh_attribution`,o=new URL(e.origin).hostname,s=7776e3,c=new Set([e.createAccount,e.bookDemo]);function l(){let e;try{e=new URL(document.referrer)}catch{return``}let{hostname:t}=e;return t===location.hostname||t===o||t.endsWith(`.${o}`)?``:`${e.protocol}//${e.host}${e.pathname}`.replace(/[^A-Za-z0-9._~:/%+-]/g,``).slice(0,i)}function u(){let e=document.cookie.split(`; `).find(e=>e.startsWith(`${a}=`));if(e)try{let t=JSON.parse(decodeURIComponent(e.slice(15)));return typeof t==`object`&&t?t:{}}catch{return{}}}function d(){let e=new URLSearchParams(location.search),t=new URLSearchParams(document.querySelector(`meta[name="default-attribution"]`)?.content.trim()??``),i={};for(let[r,a]of Object.entries(n)){let n=(e.get(r)??t.get(r)??``).trim().replace(/[^A-Za-z0-9._~+-]/g,``).slice(0,a);n&&(i[r]=n)}let d=new URLSearchParams(i),f=Object.keys(i).length>0;if(f)for(let e of document.querySelectorAll(`a[data-cta-location]`)){let t=new URL(e.href);if(c.has(t.origin+t.pathname)){for(let[e,n]of d)t.searchParams.set(e,n);e.href=t.toString()}}let p=l();if(!f&&!p)return;let m=u();if(m){if(Object.keys(n).some(e=>e in m)||!f)return;!p&&typeof m.referrer==`string`&&(p=m.referrer)}let h=encodeURIComponent(JSON.stringify({...i,...p&&{referrer:p},landing_url:`${location.pathname}${f?`?${d}`:``}`.slice(0,r),landed_at:new Date().toISOString()})),{hostname:g}=location,_=g===o||g.endsWith(`.${o}`)?`; Domain=.${o}`:``;document.cookie=`${a}=${h}; Path=/; Max-Age=${s}; SameSite=Lax; Secure${_}`}d();</script><noscript><style>
+        .logo-track {
+          animation: none !important;
+        }
+      </style></noscript><link rel="stylesheet" href="/_astro/Layout.BX6sGd32.css"><script type="module" src="/_astro/page.CNF6oJat.js"></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="wordmark" href="/" aria-label="Freedom home"><img src="/images/freedom-wordmark.svg" alt="Freedom" width="131" height="30"></a><nav aria-label="Main navigation"><a href="https://app.freedom-hr.com/" class="button button-plain"><span>Log In</span><img src="/images/arrow.svg" width="16" height="16" alt=""></a><a href="https://freedom-hr.com/book-demo" class="button button-primary" data-cta-location="header"><span>Book a demo</span><img src="/images/arrow.svg" width="16" height="16" alt=""></a></nav></header><main id="main"><article class="legal-content"><h1>Terms of Service</h1>
+<p>
+  <strong> Freedom Technology, Inc. </strong>
+  <br />
+  Effective Date: January 1, 2026
+  <br />
+  Last Updated: August 11, 2026
+</p>
+<p>
+  <strong>
+    ARBITRATION NOTICE: SECTION 16 OF THESE TERMS REQUIRES ALL DISPUTES TO BE
+    RESOLVED THROUGH BINDING INDIVIDUAL ARBITRATION. BY USING THE SERVICE, YOU
+    WAIVE YOUR RIGHT TO A JURY TRIAL AND YOUR RIGHT TO PARTICIPATE IN ANY CLASS
+    ACTION OR REPRESENTATIVE PROCEEDING AGAINST FREEDOM TECHNOLOGY.
+  </strong>
+</p>
+<h2>1. Agreement to Terms</h2>
+<p>
+  BY ACCESSING OR USING THE FREEDOM TECHNOLOGY PLATFORM OR SERVICES (THE
+  "SERVICE"), YOU ("CUSTOMER," "YOU," OR "YOUR") AGREE TO BE BOUND BY THESE
+  TERMS OF SERVICE ("TERMS") IN THEIR ENTIRETY. IF YOU DO NOT AGREE, YOU MUST
+  IMMEDIATELY CEASE USE OF THE SERVICE. IF YOU ARE ACCESSING THE SERVICE ON
+  BEHALF OF A BUSINESS, YOU REPRESENT THAT YOU HAVE FULL AUTHORITY TO BIND THAT
+  ENTITY TO THESE TERMS.
+</p>
+<p>
+  We reserve the right to modify these Terms at any time. Continued use of the
+  Service following any modification constitutes acceptance. We encourage you to
+  review these Terms periodically.
+</p>
+<h2>2. Access to the Service</h2>
+<p>
+  Freedom Technology grants you access to the Service subject to these Terms. We
+  reserve the right to:
+</p>
+<ul>
+  <li>
+    <p>
+      Modify, limit, suspend, or discontinue the Service or any feature at any
+      time, with or without notice, for any reason or no reason
+    </p>
+  </li>
+  <li>
+    <p>Introduce fees or change pricing at any time, with notice to you</p>
+  </li>
+  <li>
+    <p>Determine eligibility for access in our sole discretion</p>
+  </li>
+</ul>
+<p>
+  Access to the Service does not create any entitlement to specific features,
+  uptime, support levels, or continued availability.
+</p>
+<h2>3. Fees and Payment</h2>
+<p>
+  <strong> 3.1 Exception and Pass-Through Fees. </strong>
+  Certain events will result in fees charged directly to you. The following fees
+  apply at the rates set forth in Freedom Technology's then-current fee
+  schedule, which may be updated from time to time:
+</p>
+<p>
+  Fee Basis Failed employee account validation or payment, including
+  Notification of Change Per employee Funding of payroll via wire by Employer
+  Per wire Untimely tax filing, including but not limited to re-filing Per
+  filing Return fee for unsuccessful funds transfer from Employer, inclusive of
+  wire fees Per event Tax returns filed for Employers no longer using the
+  Services Flat fee for all filings per terminated Employer Amended tax returns
+  (includes federal and applicable state returns) Per return Printing and
+  mailing W-2 and 1099 paper returns, where required Per event
+</p>
+<p>
+  Additional exception fees may apply for other non-standard processing events
+  as determined by Freedom Technology in its sole discretion. All fees listed
+  above are non-negotiable and non-refundable. You authorize Freedom Technology
+  to debit your linked Bank Account for any such fees as they arise.
+</p>
+<p>
+  <strong> 3.2 Premium Services. </strong>
+  Freedom Technology may offer optional premium services for an additional fee,
+  as made available from time to time at our sole discretion. Premium services
+  will be presented with their applicable fees at the time of enrollment. By
+  electing a premium service, you authorize Freedom Technology to charge the
+  applicable fees to your linked Bank Account or other payment method on file.
+</p>
+<p>
+  <strong> 3.3 Fee Changes. </strong>
+  Freedom Technology reserves the right to introduce new fees or modify existing
+  fees at any time. Your continued use of the Service or any premium service
+  after a fee change takes effect constitutes acceptance of the updated fees.
+</p>
+<p>
+  <strong> 3.4 Delinquency. </strong>
+  If any amount owed is not collected due to insufficient funds, account
+  closure, or any other reason, you remain liable for the full amount plus any
+  applicable return fees, bank charges, interest at the lesser of 18% per annum
+  or the maximum rate permitted by law, and reasonable costs of collection
+  including attorneys' fees. Freedom Technology may suspend or terminate your
+  access until all outstanding amounts are resolved.
+</p>
+<h2>3. Description of Service; Scope of Responsibility</h2>
+<p>
+  Freedom Technology provides a software platform for payroll administration and
+  benefits enrollment management. We are a software platform only — not a
+  payroll processor, benefits provider, financial institution, or licensed
+  professional services firm.
+</p>
+<p>
+  Actual payroll processing and benefits brokering are performed by independent
+  third-party providers. Freedom Technology bears no responsibility whatsoever
+  for the acts, omissions, errors, or failures of any third-party provider, even
+  where such providers are accessed through or recommended by the Service.
+</p>
+<h2>4. Account Registration</h2>
+<p>
+  You agree to provide accurate information when registering and to keep it
+  current. You are solely responsible for all activity occurring under your
+  account, whether or not authorized by you. Freedom Technology is not liable
+  for any loss or damage arising from unauthorized account access.
+</p>
+<h2>5. Identity Verification; KYC; Financial Screening</h2>
+<p>
+  <strong> 5.1 </strong>
+  To comply with applicable law and to protect the integrity of the Service,
+  Freedom Technology may require you to provide identifying information about
+  your business, its owners, officers, and authorized administrators, including
+  but not limited to: full legal name, address, date of birth, Employer
+  Identification Number (EIN), government-issued identification documents, and
+  bank account information ("Identification Information"). We may verify this
+  information through third-party identity verification and credit reporting
+  services.
+</p>
+<p>
+  <strong> 5.2 </strong>
+  You represent and warrant that all Identification Information you provide is
+  truthful, current, accurate, and complete, and that you are not submitting
+  such information on behalf of an unauthorized third party. Failure to provide
+  requested Identification Information in a timely manner may result in
+  immediate suspension or termination of your access to the Service without
+  notice or liability to you.
+</p>
+<p>
+  <strong> 5.3 </strong>
+  Freedom Technology reserves the right to terminate this Agreement immediately,
+  with or without notice, and without liability to you, if we are unable to
+  verify your identity or satisfactory financial standing, or for any other
+  lawful business reason, including reasons that are confidential or that we may
+  not legally disclose. You authorize Freedom Technology to report adverse
+  business information about you to third parties, including federal or state
+  tax authorities, where permitted by law.
+</p>
+<p>
+  <strong> 5.4 </strong>
+  Freedom Technology may institute a hold on your account or funds, or terminate
+  this Agreement immediately without notice, if we determine in our sole
+  discretion that you or any of your administrators are subject to sanctions,
+  appear on any government watchlist, or are otherwise ineligible to use the
+  Service under applicable law.
+</p>
+<h2>6. ACH Debit Authorization; NACHA Compliance</h2>
+<p>
+  <strong> 6.1 Bank Account Requirement. </strong>
+  You must link at least one valid U.S. bank account to your account ("Bank
+  Account") in order to use the Service. You represent and warrant that you are
+  an authorized signatory on any Bank Account linked to your account and that
+  you have authority to authorize debits from such account.
+</p>
+<p>
+  <strong> 6.2 ACH Debit Authorization. </strong>
+  By linking a Bank Account and using the Service, you authorize Freedom
+  Technology and its payment processing partners to initiate Automated Clearing
+  House (ACH) debit entries from your Bank Account for:
+</p>
+<ul>
+  <li>
+    <p>Payroll funds to be disbursed to your employees and contractors</p>
+  </li>
+  <li>
+    <p>
+      Any applicable fees, including processing fees and exception item fees
+    </p>
+  </li>
+  <li>
+    <p>Any subscription or platform fees that may apply in the future</p>
+  </li>
+  <li>
+    <p>Any outstanding amounts owed to Freedom Technology under these Terms</p>
+  </li>
+</ul>
+<p>
+  This authorization remains in effect until your account is terminated and all
+  outstanding amounts have been collected. You may update your Bank Account
+  information at any time through the Service, subject to verification.
+</p>
+<p>
+  <strong> 6.3 NACHA Rules. </strong>
+  Your use of the Service for ACH transactions is subject to the rules and
+  operating guidelines of the National Automated Clearing House Association
+  ("NACHA") as amended from time to time. You agree to comply with all
+  applicable NACHA rules in connection with your use of the Service.
+</p>
+<p>
+  <strong> 6.4 Returned Items and Errors. </strong>
+  If a debit is returned for any reason — including insufficient funds, account
+  closure, or unauthorized transaction claims — you remain liable for the full
+  amount of the debit plus any applicable return fees, bank charges, or
+  collection costs. Freedom Technology reserves the right to re-initiate a
+  returned debit and to suspend or terminate your access to the Service until
+  all outstanding amounts are resolved.
+</p>
+<p>
+  <strong> 6.5 Resulting Errors. </strong>
+  If an error in a payroll or payment transaction results from Freedom
+  Technology's reliance on information provided by you or on your behalf,
+  Freedom Technology may attempt to correct such error but makes no warranty or
+  guarantee that it will be able to do so, in whole or in part, and will not be
+  liable for any failure to correct such error.
+</p>
+<p>
+  <strong> 6.6 No Unauthorized Chargebacks. </strong>
+  You agree not to initiate any chargeback, reversal, or recall of any ACH debit
+  properly authorized under these Terms. If you do so, Freedom Technology may
+  immediately suspend or terminate your access and pursue collection of all
+  amounts owed, including associated fees and costs.
+</p>
+<h2>7. Authorized Use and Restrictions</h2>
+<h3>
+  <strong> 7.1 </strong>
+  You may use the Service only for lawful internal business purposes.
+</h3>
+<h3>
+  <strong> 7.2 </strong>
+  You agree not to:
+</h3>
+<ul>
+  <li>
+    <p>Use the Service for any unlawful, harmful, or fraudulent purpose</p>
+  </li>
+  <li>
+    <p>
+      Attempt to access, probe, or disrupt any system or network connected to
+      the Service
+    </p>
+  </li>
+  <li>
+    <p>Reverse-engineer, decompile, or extract source code from the Service</p>
+  </li>
+  <li>
+    <p>Resell or sublicense access to the Service</p>
+  </li>
+  <li>
+    <p>Introduce malicious code or interfere with the Service's integrity</p>
+  </li>
+</ul>
+<p>
+  <strong> 7.3 </strong>
+  We reserve the right to suspend or terminate your access for any violation, or
+  for any other reason in our sole discretion, without liability to you.
+</p>
+<h2>8. Customer Data; License Grant</h2>
+<p>
+  <strong> 8.1 Your Responsibility. </strong>
+  You are solely and entirely responsible for the accuracy, legality, and
+  completeness of all data you input into the Service ("Customer Data"). Freedom
+  Technology has no obligation to verify, correct, or validate any Customer
+  Data. You accept sole responsibility for any liability arising from your
+  failure to provide accurate or timely information.
+</p>
+<p>
+  <strong> 8.2 Employee Consent. </strong>
+  You represent and warrant that you have obtained all necessary consents,
+  provided all required notices, and have all other rights necessary to submit
+  Customer Data — including personal information of your employees — to the
+  Service and to authorize Freedom Technology to process it as described in
+  these Terms and our Privacy Policy. Freedom Technology bears no liability for
+  any claim by an employee or other individual arising from your failure to
+  obtain such consent or provide such notice.
+</p>
+<p>
+  <strong> 8.3 Duty to Notify. </strong>
+  You agree to promptly notify Freedom Technology of any third-party notices you
+  receive — including from the IRS, other government agencies, insurance
+  carriers, or regulators — that could affect Freedom Technology's ability to
+  provide the Service or that could give rise to a claim against Freedom
+  Technology. Failure to provide timely notice relieves Freedom Technology of
+  any liability that could have been mitigated had notice been given.
+</p>
+<p>
+  <strong> 8.4 License to Freedom Technology. </strong>
+  By using the Service, you grant Freedom Technology a perpetual, irrevocable,
+  worldwide, royalty-free, sublicensable license to access, store, process, and
+  use Customer Data for the following purposes:
+</p>
+<ul>
+  <li>
+    <p>Providing and operating the Service</p>
+  </li>
+  <li>
+    <p>Improving, developing, and enhancing the Service and its features</p>
+  </li>
+  <li>
+    <p>
+      Generating aggregated, de-identified, or anonymized data ("Derived Data"),
+      which we may use, license, or otherwise exploit without restriction or
+      compensation to you
+    </p>
+  </li>
+  <li>
+    <p>
+      Sharing with third-party business partners, service providers, and
+      integrations in connection with delivering or enhancing the Service,
+      subject to our Privacy Policy
+    </p>
+  </li>
+  <li>
+    <p>Fraud detection, security monitoring, and abuse prevention</p>
+  </li>
+  <li>
+    <p>Internal analytics and business intelligence</p>
+  </li>
+  <li>
+    <p>Compliance with legal obligations</p>
+  </li>
+</ul>
+<p>
+  <strong> 8.5 Derived Data. </strong>
+  Derived Data that does not identify you, your business, or any individual
+  belongs exclusively to Freedom Technology and is not subject to any
+  restriction under these Terms.
+</p>
+<p>
+  <strong> 8.6 No Obligation to Store. </strong>
+  We have no obligation to maintain or back up Customer Data. You are
+  responsible for maintaining your own copies of all data you submit to the
+  Service.
+</p>
+<h2>9. Third-Party Services</h2>
+<p>
+  Your use of any third-party payroll processor, benefits broker, or other
+  integrated service ("Third-Party Service") is entirely at your own risk and
+  governed exclusively by that party's terms. Freedom Technology makes no
+  representations about, and accepts no responsibility for, any Third-Party
+  Service. We are not liable for any data shared with, or any act or omission
+  by, any Third-Party Service.
+</p>
+<h2>10. No Professional Advice</h2>
+<p>
+  Nothing in the Service constitutes legal, tax, accounting, payroll compliance,
+  or financial advice. You are solely responsible for ensuring that your use of
+  the Service and any outputs comply with all applicable laws and regulations.
+  Freedom Technology expressly disclaims any liability arising from your
+  reliance on the Service for compliance purposes.
+</p>
+<h2>11. Intellectual Property</h2>
+<p>
+  All rights in the Service — including software, design, trademarks,
+  algorithms, and documentation — are the exclusive property of Freedom
+  Technology or its licensors. These Terms grant you only a limited, revocable,
+  non-exclusive, non-transferable right to use the Service as described herein.
+  No other rights are granted.
+</p>
+<p>
+  You grant Freedom Technology a non-exclusive, royalty-free, perpetual license
+  to use your company name, logo, and general description of your use of the
+  Service for marketing and promotional purposes, including on our website, in
+  presentations, and in press materials.
+</p>
+<p>
+  If you submit any feedback, suggestions, or ideas regarding the Service
+  ("Feedback"), you grant Freedom Technology an unlimited, irrevocable,
+  perpetual, sublicensable, transferable, royalty-free license to use such
+  Feedback in any manner we see fit, without any obligation, compensation, or
+  restriction of any kind to you.
+</p>
+<h2>12. Disclaimer of Warranties</h2>
+<p>
+  THE SERVICE IS PROVIDED "AS IS," "AS AVAILABLE," AND "WITH ALL FAULTS."
+  FREEDOM TECHNOLOGY EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER
+  EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION WARRANTIES OF
+  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, RELIABILITY,
+  SECURITY, OR UNINTERRUPTED AVAILABILITY. NO ADVICE OR INFORMATION, WHETHER
+  ORAL OR WRITTEN, OBTAINED FROM FREEDOM TECHNOLOGY OR THROUGH THE SERVICE WILL
+  CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THESE TERMS. YOUR USE OF THE
+  SERVICE IS ENTIRELY AT YOUR OWN RISK.
+</p>
+<h2>13. Limitation of Liability</h2>
+<p>
+  <strong> 13.1 </strong>
+  TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, FREEDOM TECHNOLOGY'S TOTAL
+  AGGREGATE LIABILITY TO YOU FOR ANY AND ALL CLAIMS ARISING OUT OF OR RELATED TO
+  THESE TERMS OR THE SERVICE SHALL NOT EXCEED ONE HUNDRED U.S. DOLLARS
+  ($100.00).
+</p>
+<p>
+  <strong> 13.2 </strong>
+  IN NO EVENT SHALL FREEDOM TECHNOLOGY BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+  SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, INCLUDING WITHOUT
+  LIMITATION: LOST PROFITS OR REVENUE; LOST OR CORRUPTED DATA; PAYROLL ERRORS,
+  MISFILED TAXES, OR MISSED BENEFITS DEADLINES; REGULATORY FINES OR PENALTIES;
+  THIRD-PARTY SERVICE FAILURES; OR UNAUTHORIZED ACCOUNT ACCESS — EVEN IF ADVISED
+  OF THE POSSIBILITY OF SUCH DAMAGES.
+</p>
+<p>
+  <strong> 13.3 </strong>
+  You acknowledge that the liability cap and exclusions above reflect a
+  reasonable and fundamental allocation of risk between the parties.
+</p>
+<h2>14. Indemnification</h2>
+<p>
+  You agree to indemnify, defend, and hold harmless Freedom Technology and its
+  affiliates, officers, directors, employees, and agents from any claims,
+  liabilities, damages, and expenses (including attorneys' fees) arising from:
+  (a) your use of the Service; (b) Customer Data; (c) your breach of these
+  Terms; (d) your violation of any applicable law; or (e) any claim by your
+  employees or End Users in connection with the Service.
+</p>
+<h2>15. Term and Termination</h2>
+<h3>
+  <strong> 15.1 </strong>
+  These Terms remain in effect until your account is terminated.
+</h3>
+<p>
+  <strong> 15.2 </strong>
+  We may suspend or terminate your access at any time, for any reason or no
+  reason, with or without notice, without liability to you.
+</p>
+<p>
+  <strong> 15.3 Effect of Termination. </strong>
+  Upon termination, your license to use the Service immediately ends. We have no
+  obligation to retain or provide Customer Data following termination. The
+  following provisions survive termination indefinitely: Section 3 (Fees and
+  Payment), Section 6 (ACH Debit Authorization), Section 8.4 (License to Freedom
+  Technology), Section 8.5 (Derived Data), Section 11 (Intellectual Property),
+  Section 12 (Disclaimer of Warranties), Section 13 (Limitation of Liability),
+  Section 14 (Indemnification), Section 16 (Dispute Resolution), and all payment
+  obligations accrued prior to termination.
+</p>
+<h2>16. Dispute Resolution; Binding Arbitration</h2>
+<p>
+  <strong> 16.1 Informal Resolution. </strong>
+  You agree to contact us using the information below and attempt to resolve any
+  dispute informally for at least thirty (30) days before initiating formal
+  proceedings.
+</p>
+<p>
+  <strong> 16.2 Binding Arbitration. </strong>
+  All disputes shall be resolved by binding individual arbitration administered
+  by the American Arbitration Association ("AAA") under its Commercial
+  Arbitration Rules then in effect. The AAA's Consumer Arbitration Rules shall
+  not apply. YOU WAIVE YOUR RIGHT TO A JURY TRIAL.
+</p>
+<p>
+  <strong> 16.3 Class Action Waiver. </strong>
+  ALL CLAIMS MUST BE BROUGHT IN YOUR INDIVIDUAL CAPACITY. YOU MAY NOT BRING OR
+  PARTICIPATE IN ANY CLASS, COLLECTIVE, OR REPRESENTATIVE ACTION AGAINST FREEDOM
+  TECHNOLOGY.
+</p>
+<h3>
+  <strong> 16.4 Governing Law. </strong>
+  These Terms are governed by the laws of the State of Delaware.
+</h3>
+<h2>17. General</h2>
+<h3>
+  <strong> 17.1 </strong>
+  These Terms are the entire agreement between you and Freedom Technology
+  regarding the Service.
+</h3>
+<p>
+  <strong> 17.2 </strong>
+  If any provision is unenforceable, it shall be modified minimally to be
+  enforceable; all other provisions remain in effect.
+</p>
+<p>
+  <strong> 17.3 </strong>
+  Freedom Technology may assign these Terms freely. You may not assign without
+  our written consent.
+</p>
+<p>
+  <strong> 17.4 Force Majeure. </strong>
+  Freedom Technology is not liable for any delay or failure in performance
+  resulting from causes beyond our reasonable control, including acts of God,
+  changes to laws or regulations, embargoes, wars, terrorist acts, failures by
+  third-party technology or infrastructure providers, riots, fires, earthquakes,
+  floods, pandemics, power outages, strikes, acts of hackers, or acts of
+  internet service providers.
+</p>
+<p>
+  <strong> 17.5 Electronic Agreement. </strong>
+  These Terms, and any acceptance hereof, shall be treated in all respects as an
+  original contract with the same binding legal effect as a signed original
+  delivered in person. Neither party may argue that a contract was not formed
+  based on the use of electronic means to indicate acceptance, or because any
+  signature or acceptance was transmitted electronically.
+</p>
+<h3>
+  <strong> 17.6 </strong>
+  Questions about these Terms should be directed to the contact information
+  below.
+</h3>
+<h2>18. Contact</h2>
+<p>
+  <strong> Freedom Technology, Inc. </strong>
+  <br />
+  <!--$-->
+  <a href="mailto:legal@freedom-hr.com"> legal@freedom-hr.com </a>
+  <!--/$-->
+</p>
+<p>
+  <em> © 2026 Freedom Technology, Inc. All rights reserved. </em>
+</p>
+</article></main><footer class="site-footer" data-astro-cid-jo6i4kqk><div class="footer-cta" data-astro-cid-jo6i4kqk><h2 data-astro-cid-jo6i4kqk>Start outsourcing your HR admin work to us today.</h2><a href="https://freedom-hr.com/book-demo" class="button button-primary" data-cta-location="footer"><span>
+          Book a demo
+        </span><img src="/images/arrow.svg" width="16" height="16" alt=""></a></div><div class="footer-links" data-astro-cid-jo6i4kqk><nav aria-labelledby="footer-compare" data-astro-cid-jo6i4kqk><h2 id="footer-compare" data-astro-cid-jo6i4kqk>Compare</h2><a href="/freedom-vs-gusto" data-astro-cid-jo6i4kqk>Freedom vs Gusto</a><a href="/freedom-vs-adp" data-astro-cid-jo6i4kqk>Freedom vs ADP</a><a href="/freedom-vs-rippling" data-astro-cid-jo6i4kqk>Freedom vs Rippling</a></nav><nav aria-labelledby="footer-product" data-astro-cid-jo6i4kqk><h2 id="footer-product" data-astro-cid-jo6i4kqk>Product</h2><a href="/free-payroll" data-astro-cid-jo6i4kqk>Free Payroll</a><a href="mailto:hello@freedom-hr.com" data-astro-cid-jo6i4kqk>Support</a></nav></div><div class="footer-bottom" data-astro-cid-jo6i4kqk><a href="/" data-astro-cid-jo6i4kqk>Freedom Technology, Inc.© 2026</a><nav aria-label="Footer navigation" data-astro-cid-jo6i4kqk><a href="/privacy-policy" data-astro-cid-jo6i4kqk>Privacy Policy</a><a href="/terms-of-service" data-astro-cid-jo6i4kqk>Terms of service</a></nav></div></footer></body></html>

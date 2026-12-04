@@ -1,0 +1,334 @@
+{
+  "case_id": "case2_nautomic",
+  "researched_on": "2026-12-03",
+  "third_party_mentions": 0,
+  "first_party_named_people": 0,
+  "steps": [
+    {
+      "n": 1,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://nautomic.co",
+      "outcome": "partial",
+      "finding": "Company pitch: AI data-centre modules at sea, powered by small modular reactors and cooled by seawater. Only contact is a shared founders@ inbox. No names, legal entity, address or social links. Navigation labels: Module, Site, Fleet, Gulf, America, Planet.",
+      "method": "GET"
+    },
+    {
+      "n": 2,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://nautomic.co/why-ocean",
+      "outcome": "miss",
+      "finding": "A land versus space versus ocean scorecard. Footer shows the brand and 2026 only. No byline or names.",
+      "method": "GET"
+    },
+    {
+      "n": 3,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "Nautomic \"AI factories at sea\" small modular reactors founder",
+      "outcome": "miss",
+      "finding": "Nothing on Nautomic. Surfaced Atomarine, a Y Combinator company with a very similar thesis and a reported $19m seed round (logged as a lookalike).",
+      "method": "GET"
+    },
+    {
+      "n": 4,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "Nautomic nautical atomic startup",
+      "outcome": "miss",
+      "finding": "Only other marine-nuclear companies, including one that reported a $75m seed round for ship-mounted reactors.",
+      "method": "GET"
+    },
+    {
+      "n": 5,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"nautomic.co\"",
+      "outcome": "miss",
+      "finding": "No page anywhere cites the domain.",
+      "method": "GET"
+    },
+    {
+      "n": 6,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://rdap.org/domain/nautomic.co",
+      "outcome": "blocked",
+      "finding": "Domain-registration lookup failed with a client error.",
+      "method": "GET"
+    },
+    {
+      "n": 7,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://crt.sh/?q=nautomic.co&output=json",
+      "outcome": "blocked",
+      "finding": "Certificate-transparency lookup refused automated access.",
+      "method": "GET"
+    },
+    {
+      "n": 8,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "Nautomic founder \"AI factories\" ocean SMR linkedin OR twitter",
+      "outcome": "miss",
+      "finding": "No profile or post mentions Nautomic.",
+      "method": "GET"
+    },
+    {
+      "n": 9,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "Nautomic",
+      "outcome": "miss",
+      "finding": "Results are for similarly spelled products (a BAE autonomy system, a diving start-up).",
+      "method": "GET"
+    },
+    {
+      "n": 10,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://web.archive.org/web/2026*/nautomic.co*",
+      "outcome": "blocked",
+      "finding": "Archive lookup blocked for the tool.",
+      "method": "GET"
+    },
+    {
+      "n": 11,
+      "stage": "discover",
+      "tool": "curl-GET",
+      "target": "https://nautomic.co/",
+      "outcome": "blocked",
+      "finding": "Sandbox proxy refused the connection (403). Not retried.",
+      "method": "GET"
+    },
+    {
+      "n": 12,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"AI factories at sea\"",
+      "outcome": "miss",
+      "finding": "The phrase is used about other companies (floating-wind and wave-powered compute, one reporting a $140m round). None is Nautomic.",
+      "method": "GET"
+    },
+    {
+      "n": 13,
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://opencorporates.com/companies?q=nautomic",
+      "outcome": "blocked",
+      "finding": "Registry search page failed with a client error.",
+      "method": "GET"
+    },
+    {
+      "n": 14,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://nautomic.co/",
+      "outcome": "partial",
+      "finding": "Metadata pass: no author tag, site-builder tag, analytics ID or third-party script. One image asset. Looks hand-built and deliberately minimal.",
+      "method": "GET"
+    },
+    {
+      "n": 15,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Nautomic\" SMR data center offshore startup founders stealth 2026",
+      "outcome": "miss",
+      "finding": "Again only Atomarine coverage, including a post dated 27 July 2026 announcing its launch out of Y Combinator.",
+      "method": "GET"
+    },
+    {
+      "n": 16,
+      "stage": "corroborate",
+      "tool": "WebSearch",
+      "target": "Atomarine \"Nautomic\"",
+      "outcome": "miss",
+      "finding": "No document mentions both names.",
+      "method": "GET"
+    },
+    {
+      "n": 17,
+      "stage": "corroborate",
+      "tool": "WebFetch",
+      "target": "https://www.ycombinator.com/companies/atomarine",
+      "outcome": "partial",
+      "finding": "Lookalike profile: Y Combinator Summer 2026 company with two named founders, its own domain, and no former names listed.",
+      "method": "GET"
+    },
+    {
+      "n": 18,
+      "stage": "corroborate",
+      "tool": "WebFetch",
+      "target": "https://atomarine.co",
+      "outcome": "partial",
+      "finding": "Lookalike site is built on Webflow, uses different vocabulary, has no scorecard page, and never mentions Nautomic. Nothing links the two.",
+      "method": "GET"
+    },
+    {
+      "n": 19,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://efts.sec.gov/LATEST/search-index?q=%22Nautomic%22",
+      "outcome": "miss",
+      "finding": "Zero EDGAR hits.",
+      "method": "GET"
+    }
+  ],
+  "entities": [
+    {
+      "id": "nautomic_site_org",
+      "name": "Nautomic (operator of nautomic.co; legal entity unknown)",
+      "signals": [
+        {
+          "type": "input_is_canonical_handle",
+          "note": "The input is the company's own domain.",
+          "source": "https://nautomic.co",
+          "step": 1,
+          "seen_in": "page"
+        }
+      ]
+    }
+  ],
+  "people": [],
+  "excluded": [],
+  "lookalikes": [
+    {
+      "name": "Atomarine, Inc.",
+      "url": "https://atomarine.co",
+      "similar": "Offshore AI data centres powered by small modular reactors; both names blend 'atom' with a sea word; both use .co domains; same four objections (grid, land, water, community opposition).",
+      "different": "Named founders and Y Combinator backing versus anonymous; Webflow site versus hand-built page; barges and power ships versus modules and a Gulf focus; no cross-reference in either direction."
+    }
+  ],
+  "open_routes": [
+    {
+      "route": "Public profiles that list Nautomic as employer: search engines, a licensed people-data provider, or a person searching while logged out",
+      "origin": "people_data",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "a profile names a founder",
+          "p": 0.15
+        }
+      ],
+      "why": "Nothing indexed today; founders sometimes list a stealth employer."
+    },
+    {
+      "route": "State registries (Delaware, Texas, Louisiana, California, Wyoming) for an entity named Nautomic",
+      "origin": "state_registry",
+      "needs_human": true,
+      "stages": [
+        {
+          "what": "an entity is found and its filing names an officer",
+          "p": 0.1
+        }
+      ],
+      "why": "Legal name may differ from the brand, and Delaware lists no officers."
+    },
+    {
+      "route": "Social-handle and code-host search for the brand name",
+      "origin": "social",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "an account names its owner",
+          "p": 0.07
+        }
+      ],
+      "why": "Site links to none."
+    },
+    {
+      "route": "Hosting headers and any public source repository for the hand-built site",
+      "origin": "repo_hosting",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "a commit author or deploy account is exposed",
+          "p": 0.05
+        }
+      ],
+      "why": "Static sites are often deployed from a public repository."
+    },
+    {
+      "route": "USPTO trademark search for the name (applicant and signatory)",
+      "origin": "uspto",
+      "needs_human": true,
+      "stages": [
+        {
+          "what": "an application exists and names a founder, not outside counsel",
+          "p": 0.05
+        }
+      ],
+      "why": "New companies often file late; counsel must be excluded like an agent."
+    },
+    {
+      "route": "Domain registration record via an RDAP client",
+      "origin": "whois",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "registrant is not redacted",
+          "p": 0.05
+        }
+      ],
+      "why": ".co registrant data is normally redacted."
+    },
+    {
+      "route": "Certificate transparency and DNS records for subdomains or mail-provider hints",
+      "origin": "dns",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "a record names a person",
+          "p": 0.05
+        }
+      ],
+      "why": "Rarely names a person."
+    },
+    {
+      "route": "Web archive for an earlier version of the site",
+      "origin": "archive",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "an earlier version named people",
+          "p": 0.03
+        }
+      ],
+      "why": "Site appears new."
+    },
+    {
+      "route": "Site housekeeping files and image metadata (robots.txt, sitemap.xml, security.txt, og-image)",
+      "origin": "site_files",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "a file names a person",
+          "p": 0.02
+        }
+      ],
+      "why": "Cheap to check; rarely productive."
+    }
+  ],
+  "correlation_discount": 0.3,
+  "input_source_read": true,
+  "hypotheses": [
+    {
+      "statement": "Nautomic is a second brand run by the Atomarine founders",
+      "probability": 0.15,
+      "status": "unsupported",
+      "steps": [
+        3,
+        15,
+        16,
+        17,
+        18
+      ],
+      "for": "Same thesis; both names blend 'atom' with a sea word; same domain suffix; same four objections (grid, land, water, local opposition).",
+      "against": "No document mentions both names. No shared text, design or contact address. Atomarine's directory profile lists no former names. A second brand would differ on purpose, so different site builders and vocabulary are weak evidence either way.",
+      "test": "Compare the registration date of nautomic.co with Atomarine's 27 July 2026 launch; look for a trademark filing for the name."
+    }
+  ],
+  "schema_version": 2
+}

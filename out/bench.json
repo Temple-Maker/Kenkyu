@@ -1,0 +1,261 @@
+{
+  "benchmark": {
+    "cases": 2000,
+    "seed": 0,
+    "kind": "simulated; see founder_finder/simulate.py for the noise model"
+  },
+  "headline": {
+    "cases": 2000,
+    "cases_without_result": 0,
+    "coverage": 0.055,
+    "precision": 1.0,
+    "recall_on_findable": 0.07227332457293036,
+    "false_attribution_rate": 0.0,
+    "unavoidable_abstention_share": 0.2529100529100529,
+    "wrong_company": 0,
+    "wrong_person": 0,
+    "intervals_90pct": {
+      "false_attribution_rate": [
+        0.0,
+        0.0
+      ],
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "coverage": [
+        0.046,
+        0.062
+      ]
+    },
+    "log_loss": 0.5453098989298336,
+    "calibration_n": 1782,
+    "brier": 0.18956352749719418,
+    "expected_calibration_error": 0.11418742985409651,
+    "ece_90pct_interval": [
+      0.098,
+      0.13
+    ]
+  },
+  "risk_coverage": [
+    {
+      "threshold": 0.3,
+      "coverage": 0.0805,
+      "precision": 0.9938,
+      "recall_on_findable": 0.1051,
+      "false_attribution_rate": 0.0005,
+      "wrong_company": 0,
+      "wrong_person": 1,
+      "utility": 0.075
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.076,
+      "precision": 0.9934,
+      "recall_on_findable": 0.0992,
+      "false_attribution_rate": 0.0005,
+      "wrong_company": 0,
+      "wrong_person": 1,
+      "utility": 0.0705
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.0615,
+      "precision": 1.0,
+      "recall_on_findable": 0.0808,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.0615
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.055
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.055
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.055
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.055
+    },
+    {
+      "threshold": 0.95,
+      "coverage": 0.04,
+      "precision": 1.0,
+      "recall_on_findable": 0.0526,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "utility": 0.04
+    }
+  ],
+  "operating_point": {
+    "wrong_name_cost": 10,
+    "best_threshold": 0.3,
+    "shipped_threshold": 0.8
+  },
+  "ablation": [
+    {
+      "rule_removed": "all rules on (shipped)",
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0
+    },
+    {
+      "rule_removed": "no evidence gate",
+      "coverage": 0.1545,
+      "precision": 0.9871,
+      "recall_on_findable": 0.2004,
+      "false_attribution_rate": 0.002,
+      "wrong_company": 0,
+      "wrong_person": 4,
+      "extra_wrong_names_per_1000": 2.0,
+      "extra_coverage_points": 10.0
+    },
+    {
+      "rule_removed": "no snippet cap",
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "extra_wrong_names_per_1000": 0.0,
+      "extra_coverage_points": 0.0
+    },
+    {
+      "rule_removed": "no same-class discount",
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "extra_wrong_names_per_1000": 0.0,
+      "extra_coverage_points": 0.0
+    },
+    {
+      "rule_removed": "no cap without a primary source",
+      "coverage": 0.055,
+      "precision": 1.0,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "extra_wrong_names_per_1000": 0.0,
+      "extra_coverage_points": 0.0
+    },
+    {
+      "rule_removed": "no share kept for an unseen company",
+      "coverage": 0.056,
+      "precision": 1.0,
+      "recall_on_findable": 0.0736,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "extra_wrong_names_per_1000": 0.0,
+      "extra_coverage_points": 0.1
+    },
+    {
+      "rule_removed": "no evidence against",
+      "coverage": 0.0555,
+      "precision": 0.991,
+      "recall_on_findable": 0.0723,
+      "false_attribution_rate": 0.0005,
+      "wrong_company": 0,
+      "wrong_person": 1,
+      "extra_wrong_names_per_1000": 0.5,
+      "extra_coverage_points": 0.1
+    },
+    {
+      "rule_removed": "no officer / founder split",
+      "coverage": 0.0525,
+      "precision": 1.0,
+      "recall_on_findable": 0.069,
+      "false_attribution_rate": 0.0,
+      "wrong_company": 0,
+      "wrong_person": 0,
+      "extra_wrong_names_per_1000": 0.0,
+      "extra_coverage_points": -0.3
+    },
+    {
+      "rule_removed": "no service-provider exclusion",
+      "coverage": 0.0895,
+      "precision": 0.5698,
+      "recall_on_findable": 0.067,
+      "false_attribution_rate": 0.0385,
+      "wrong_company": 0,
+      "wrong_person": 77,
+      "extra_wrong_names_per_1000": 38.5,
+      "extra_coverage_points": 3.4
+    }
+  ],
+  "fitted_vs_priors": {
+    "candidates": 4077,
+    "folds": 5,
+    "hand_set_priors": {
+      "brier": 0.0911,
+      "log_loss": 0.2777,
+      "ece": 0.0266
+    },
+    "fitted_held_out": {
+      "brier": 0.1062,
+      "log_loss": 0.3619,
+      "ece": 0.0102
+    },
+    "weights_log_odds": {
+      "T1_gov_filing": 2.12,
+      "T2_first_party_states_role": 1.27,
+      "T3_reputable_press": 0.7,
+      "T4_self_reported_profile": 1.76,
+      "T5_data_aggregator": -0.16,
+      "T6_first_party_implies_role": -0.48,
+      "T7_weak_inference": -1.17,
+      "snippet_items": 0.57,
+      "hard_link": 1.6,
+      "soft_entities": -0.27,
+      "contra_items": -0.65,
+      "bias": -1.66
+    }
+  },
+  "throughput": {
+    "cases": 2000,
+    "p50_microseconds": 77.8,
+    "p99_microseconds": 204.0,
+    "cases_per_second": 11810,
+    "peak_kib_holding_500_results": 2826
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.key
+grok_x_results.json
+.DS_Store
+*.pem
+*api_key*
+*apikey*
+data/bench/

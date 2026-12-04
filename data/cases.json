@@ -1,0 +1,32 @@
+[
+  {
+    "id": "case1_freedom_benefit",
+    "label": "Example 1: Freedom Benefit",
+    "raw_input": {
+      "name": "Freedom Benefit",
+      "url": "https://www.linkedin.com/company/freedom-benefit/"
+    }
+  },
+  {
+    "id": "case2_nautomic",
+    "label": "Example 2: Nautomic",
+    "raw_input": {
+      "name": "Nautomic",
+      "url": "https://nautomic.co",
+      "domain": "nautomic.co"
+    }
+  },
+  {
+    "id": "case3_kotetsu",
+    "label": "Example 3: Kotetsu Robotics, Inc.",
+    "raw_input": {
+      "name": "Kotetsu Robotics, Inc.",
+      "file_number": "10735766",
+      "formation_date": "2026-08-14",
+      "entity_kind": "Corporation",
+      "entity_type": "General",
+      "residency": "Domestic",
+      "state": "DELAWARE"
+    }
+  }
+]

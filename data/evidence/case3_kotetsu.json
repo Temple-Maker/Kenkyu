@@ -1,0 +1,467 @@
+{
+  "case_id": "case3_kotetsu",
+  "researched_on": "2026-12-04",
+  "third_party_mentions": 3,
+  "first_party_named_people": 1,
+  "steps": [
+    {
+      "n": 1,
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\"",
+      "outcome": "hit",
+      "finding": "Found kotetsu.ai, which presents itself as Kotetsu Robotics, Inc., a robotics company in Los Angeles.",
+      "method": "GET"
+    },
+    {
+      "n": 2,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://kotetsu.ai/",
+      "outcome": "partial",
+      "finding": "No people named. Says it works with humanoid robots that other companies build and does not build the robot itself. Refers to a single, unnamed founder who signs letters to supporters. Shows Booster Robotics, Unitree, NVIDIA and UCLA logos. Only other pages: /contact/ and /gifts/.",
+      "method": "GET"
+    },
+    {
+      "n": 3,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "Kotetsu Robotics Los Angeles humanoid founder CEO",
+      "outcome": "miss",
+      "finding": "Only unrelated robotics companies and people.",
+      "method": "GET"
+    },
+    {
+      "n": 4,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://kotetsu.ai/contact/",
+      "outcome": "partial",
+      "finding": "Read only; nothing submitted. Generic address hello@kotetsu.ai and the legal name. No person named.",
+      "method": "GET"
+    },
+    {
+      "n": 5,
+      "stage": "extract",
+      "tool": "WebFetch",
+      "target": "https://kotetsu.ai/gifts/",
+      "outcome": "partial",
+      "finding": "Read only; no checkout started. Page states the company is a Delaware corporation, takes gifts by card, wallet or bank transfer through Stripe, says a person called Carter sends bank-transfer details from the shared inbox, and says the founder writes dated thank-you notes. The founder is not named.",
+      "method": "GET"
+    },
+    {
+      "n": 6,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" linkedin",
+      "outcome": "partial",
+      "finding": "A UCLA student's public post lists Kotetsu Robotics among 25 companies at a UCLA engineering career fair. No company or founder profile surfaced.",
+      "method": "GET"
+    },
+    {
+      "n": 7,
+      "stage": "corroborate",
+      "tool": "WebSearch",
+      "target": "Kotetsu Robotics Carter founder UCLA humanoid Los Angeles",
+      "outcome": "miss",
+      "finding": "No result ties a person named Carter to the company.",
+      "method": "GET"
+    },
+    {
+      "n": 8,
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://opencorporates.com/companies/us_de/10735766",
+      "outcome": "hit",
+      "finding": "Delaware record matches the given file number and name. Registered agent is Legalinc Corporate Services Inc. One 'officer' entry exists behind a login with no position label; since Delaware publishes no officers it is probably the agent. Shows a California branch registration, B20260474350.",
+      "method": "GET"
+    },
+    {
+      "n": 9,
+      "stage": "discover",
+      "tool": "curl-GET",
+      "target": "https://kotetsu.ai/",
+      "outcome": "blocked",
+      "finding": "Sandbox proxy refused the connection (403), so raw HTML could not be inspected. Not retried.",
+      "method": "GET"
+    },
+    {
+      "n": 10,
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://opencorporates.com/companies/us_ca/B20260474350",
+      "outcome": "hit",
+      "finding": "California record: active out-of-state stock corporation, parent is the Delaware entity. Agent is Republic Registered Agent Inc at a Sacramento virtual-office address. One 'officer' entry exists behind a login with no position label; it may be the agent.",
+      "method": "GET"
+    },
+    {
+      "n": 11,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"KOTETSU ROBOTICS, INC.\" California B20260474350 officer CEO",
+      "outcome": "miss",
+      "finding": "No Kotetsu filing surfaced. Useful side finding: California filing PDFs for other companies are indexed by search engines and list CEO, CFO and Secretary by name.",
+      "method": "GET"
+    },
+    {
+      "n": 12,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" founder",
+      "outcome": "partial",
+      "finding": "A YouTube-jobs board shows a Kotetsu Robotics listing for a content lead.",
+      "method": "GET"
+    },
+    {
+      "n": 13,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" \"Content Lead\" YouTube Brand job",
+      "outcome": "partial",
+      "finding": "Earliest listing found, announced 25 Aug 2026: part-time, on site in Los Angeles. No hiring manager named.",
+      "method": "GET"
+    },
+    {
+      "n": 14,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "bizfileonline.sos.ca.gov \"Kotetsu Robotics, Inc.\" Statement of Information",
+      "outcome": "miss",
+      "finding": "Filing not indexed.",
+      "method": "GET"
+    },
+    {
+      "n": 15,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" careers OR hiring OR internship Los Angeles humanoid",
+      "outcome": "miss",
+      "finding": "Only generic job-board pages.",
+      "method": "GET"
+    },
+    {
+      "n": 16,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://ytjobs.co/job/28272",
+      "outcome": "miss",
+      "finding": "Page is a different company's listing; the Kotetsu listing has no direct URL in search results.",
+      "method": "GET"
+    },
+    {
+      "n": 17,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "ytjobs Kotetsu Robotics \"Content Lead\" founder humanoid Los Angeles",
+      "outcome": "miss",
+      "finding": "Nothing new.",
+      "method": "GET"
+    },
+    {
+      "n": 18,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"kotetsu.ai\"",
+      "outcome": "miss",
+      "finding": "No third-party page cites the domain.",
+      "method": "GET"
+    },
+    {
+      "n": 19,
+      "stage": "corroborate",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" UCLA engineering career fair OR Handshake OR Samueli",
+      "outcome": "partial",
+      "finding": "Confirms the fair was the 2026 ASME at UCLA MAE x MSE Career Fair with 25 companies. No company representative named.",
+      "method": "GET"
+    },
+    {
+      "n": 20,
+      "stage": "corroborate",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics\" Carter founder CEO linkedin",
+      "outcome": "miss",
+      "finding": "Only unrelated people named Carter. None used.",
+      "method": "GET"
+    },
+    {
+      "n": 21,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"Kotetsu Robotics, Inc.\" \"Formed In\" DELAWARE \"Chief Executive Officer\" bizfileonline",
+      "outcome": "miss",
+      "finding": "Other companies' filings only.",
+      "method": "GET"
+    },
+    {
+      "n": 22,
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "\"B20260474350\"",
+      "outcome": "miss",
+      "finding": "No mirror site carries the California record.",
+      "method": "GET"
+    },
+    {
+      "n": 23,
+      "stage": "extract",
+      "tool": "WebFetch",
+      "target": "https://kotetsu.ai/gifts/",
+      "outcome": "partial",
+      "finding": "Second, targeted read: Carter is the only person named anywhere on the site; no surname, title or signature.",
+      "method": "GET"
+    },
+    {
+      "n": 24,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://efts.sec.gov/LATEST/search-index?q=%22Kotetsu%20Robotics%22",
+      "outcome": "miss",
+      "finding": "Zero EDGAR hits, so no Form D naming officers.",
+      "method": "GET"
+    },
+    {
+      "n": 25,
+      "method": "GET",
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://bizfileonline.sos.ca.gov/search/business",
+      "outcome": "blocked",
+      "finding": "California Secretary of State business search returned a client error to the fetch tool. No filing seen."
+    },
+    {
+      "n": 26,
+      "method": "GET",
+      "stage": "discover",
+      "tool": "Browser",
+      "target": "https://bizfileonline.sos.ca.gov/search/business",
+      "outcome": "blocked",
+      "finding": "Opened in the owner's browser. The site showed a bot check before the search tool. Not completed by the agent; left for a person."
+    },
+    {
+      "n": 27,
+      "method": "GET",
+      "stage": "resolve",
+      "tool": "OwnerBrowser",
+      "target": "https://bizfileonline.sos.ca.gov/search/business",
+      "outcome": "hit",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Owner, by hand in their own browser, passed the site's check and searched 'Kotetsu Robotics'. Record B20260474350: registered 10/23/2026, status active, out-of-state stock corporation formed in Delaware. Statement of Information not yet filed (due 01/21/2027), so no officer list exists yet. Agent: Republic Registered Agent Inc; the record also lists one of the agent's own employees, who is excluded like the agent and not named here."
+    },
+    {
+      "n": 28,
+      "method": "GET",
+      "stage": "extract",
+      "tool": "OwnerBrowser",
+      "target": "https://bizfileonline.sos.ca.gov/search/business",
+      "outcome": "hit",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "document": "data/sources/kotetsu_ca_filing_B20260474350.pdf",
+      "finding": "Owner opened the record's filing history and downloaded the one filing on record: 'Statement and Designation, Out-of-State Stock Corporation', filed 10/23/2026. Saved in the repo as data/sources/kotetsu_ca_filing_B20260474350.pdf. The electronic signature reads Carter Stambaugh under the statement 'I am a corporate officer and am authorized to sign on behalf of the out-of-state corporation.' Page 2 is a Delaware good-standing certificate for KOTETSU ROBOTICS, INC. showing file number 10735766 and incorporation on 14 August 2026.",
+      "text": "data/sources/kotetsu_ca_filing_B20260474350.txt"
+    },
+    {
+      "n": 29,
+      "method": "GET",
+      "stage": "extract",
+      "tool": "LocalDocument",
+      "target": "data/sources/kotetsu_ca_filing_B20260474350.pdf",
+      "outcome": "hit",
+      "finding": "Agent read both pages of the saved PDF and confirmed step 28 word for word: file no. B20260474350, filed 10/23/2026; signature 'Carter Stambaugh' dated 10/23/2026 beside the ticked corporate-officer statement; no title given. Principal, mailing and California addresses are all the agent's Sacramento suite. Page 2: Delaware certificate dated 10-22-26, file number 10735766, incorporated 14 August 2026. The agent cannot confirm the PDF's origin beyond the owner's account and the state's stamps on each page. Text for quote checks was extracted from the PDF with pdftotext and saved beside it.",
+      "text": "data/sources/kotetsu_ca_filing_B20260474350.txt"
+    },
+    {
+      "n": 30,
+      "method": "GET",
+      "stage": "corroborate",
+      "tool": "GrokXSearch",
+      "target": "\"Kotetsu Robotics\", \"kotetsu.ai\" (tools/grok_x_search.py, case 'kotetsu')",
+      "outcome": "miss",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Owner-run Grok search of X. No post or bio names anyone at the company. Raw output (grok_x_results.json) is deliberately not committed, so the agent could not check it."
+    }
+  ],
+  "entities": [
+    {
+      "id": "kotetsu_site_org",
+      "name": "Kotetsu Robotics, Inc. (Delaware file 10735766; operator of kotetsu.ai)",
+      "signals": [
+        {
+          "type": "registry_id_exact",
+          "note": "The California filing attaches a Delaware good-standing certificate showing file number 10735766 and incorporation on 14 August 2026: the identifiers given as input.",
+          "source": "https://bizfileonline.sos.ca.gov/search/business",
+          "step": 28,
+          "seen_in": "page",
+          "quotes": [
+            "10735766",
+            "KOTETSU ROBOTICS, INC.",
+            "INCORPORATED ON THE FOURTEENTH DAY OF AUGUST"
+          ]
+        },
+        {
+          "type": "exact_legal_name_same_jurisdiction",
+          "note": "Site states the exact legal name and that it is a Delaware corporation.",
+          "source": "https://kotetsu.ai/gifts/",
+          "step": 5,
+          "seen_in": "page"
+        },
+        {
+          "type": "distinctive_name_match",
+          "note": "Coined name; no second company of this name found.",
+          "source": "https://kotetsu.ai/",
+          "step": 1,
+          "seen_in": "snippet"
+        },
+        {
+          "type": "timeline_consistent",
+          "note": "First job listing appears 11 days after the 14 Aug 2026 incorporation.",
+          "source": "https://x.com/YTJobsSpotlight/status/2092283381975257240",
+          "step": 13,
+          "seen_in": "snippet"
+        },
+        {
+          "type": "location_consistent",
+          "note": "Site says Los Angeles; the Delaware entity registered a California branch.",
+          "source": "https://opencorporates.com/companies/us_ca/B20260474350",
+          "step": 10,
+          "seen_in": "page"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Carter Stambaugh",
+      "name_complete": true,
+      "role_type": "officer",
+      "role_claimed": "Corporate officer (title not stated); founder not stated by any source",
+      "note": "Typed electronic signature; officer status is self-attested on the filing. The site evidence matches on the given name only.",
+      "entity_id": "kotetsu_site_org",
+      "evidence": [
+        {
+          "tier": "T1_gov_filing",
+          "origin": "ca_sos",
+          "source": "https://bizfileonline.sos.ca.gov/search/business",
+          "step": 28,
+          "seen_in": "page",
+          "note": "Signed the company's California Statement and Designation (B20260474350, filed 10/23/2026) under the statement that the signer is a corporate officer authorised to sign. PDF re-read by the agent at step 29.",
+          "quotes": [
+            "I am a corporate officer and am authorized to sign on behalf of the out-of-state corporation.",
+            "Carter Stambaugh"
+          ],
+          "supports": "officer"
+        },
+        {
+          "tier": "T6_first_party_implies_role",
+          "origin": "kotetsu.ai",
+          "source": "https://kotetsu.ai/gifts/",
+          "step": 5,
+          "seen_in": "page",
+          "note": "The company's gifts page names 'Carter' as the one who sends payment details. Given name only; logged as a lead before the filing was seen."
+        }
+      ],
+      "contra": [
+        {
+          "type": "referent_mismatch",
+          "step": 5,
+          "note": "The gifts page refers to 'the founder' separately, in the third person, so Carter and the founder may be two people. A doubt about 'founder' only; it says nothing against 'officer'.",
+          "role": "founder"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Legalinc Corporate Services Inc",
+      "reason": "Delaware registered agent",
+      "source": "https://opencorporates.com/companies/us_de/10735766",
+      "step": 8
+    },
+    {
+      "name": "Republic Registered Agent Inc",
+      "reason": "California agent for service of process",
+      "source": "https://opencorporates.com/companies/us_ca/B20260474350",
+      "step": 10
+    },
+    {
+      "name": "Listed employee of Republic Registered Agent Inc (name not recorded)",
+      "reason": "The agent's own employee shown on the California record; excluded like the agent",
+      "source": "https://bizfileonline.sos.ca.gov/search/business",
+      "step": 27
+    }
+  ],
+  "lookalikes": [],
+  "open_routes": [
+    {
+      "route": "A person re-reads California record B20260474350 after the Statement of Information is filed (due 01/21/2027)",
+      "origin": "ca_sos",
+      "needs_human": true,
+      "stages": [
+        {
+          "what": "the statement is filed and the record opens",
+          "p": 0.85
+        },
+        {
+          "what": "it lists the CEO, Secretary and CFO by name, confirming or correcting the title",
+          "p": 0.9
+        }
+      ],
+      "why": "The filing seen so far proves 'an officer' but gives no title. The Statement of Information names officers by title."
+    },
+    {
+      "route": "Public profiles listing Kotetsu Robotics as employer, via search-engine snippets",
+      "origin": "linkedin",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "an indexed profile names a founder or officer",
+          "p": 0.2
+        }
+      ],
+      "why": "Company is under four months old and the founder has kept their name off the site."
+    },
+    {
+      "route": "Partner, reseller or university listings (career-fair employer page, robot makers' partner directories)",
+      "origin": "partner_listings",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "a listing names a company representative with a title",
+          "p": 0.1
+        }
+      ],
+      "why": "Often behind a login or naming only a recruiter."
+    }
+  ],
+  "correlation_discount": 0.05,
+  "input_source_read": true,
+  "schema_version": 2,
+  "hypotheses": [
+    {
+      "statement": "Carter Stambaugh is an officer of this exact company",
+      "probability": 0.95,
+      "status": "owner's judgement; supported by the filing",
+      "steps": [
+        28,
+        29,
+        5
+      ],
+      "for": "Signed the state filing as a corporate officer; the filing carries the input's Delaware file number; the company's own site names a Carter.",
+      "against": "Signature is typed and officer status self-attested; no title given.",
+      "test": "California Statement of Information, due 01/21/2027, should list officers by title."
+    },
+    {
+      "statement": "Carter Stambaugh is also the founder",
+      "probability": 0.75,
+      "status": "owner's judgement; inferred, no source states it",
+      "steps": [
+        28,
+        2,
+        5
+      ],
+      "for": "The site speaks of a single founder and names only Carter; he signed the company's first state filing ten weeks after incorporation.",
+      "against": "No source says founder. The gifts page mentions 'the founder' separately from Carter.",
+      "test": "Statement of Information (CEO field), a press mention, or a first-party page that names the founder."
+    }
+  ]
+}

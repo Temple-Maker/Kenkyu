@@ -1,0 +1,426 @@
+{
+  "case_id": "case1_freedom_benefit",
+  "researched_on": "2026-12-04",
+  "third_party_mentions": 3,
+  "first_party_named_people": 0,
+  "steps": [
+    {
+      "n": 1,
+      "stage": "discover",
+      "tool": "WebFetch",
+      "target": "https://www.linkedin.com/company/freedom-benefit/",
+      "outcome": "blocked",
+      "finding": "LinkedIn disallows automated fetches. Page content not read. Not circumvented.",
+      "method": "GET",
+      "date": "2026-12-03"
+    },
+    {
+      "n": 2,
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit\" company founder",
+      "outcome": "miss",
+      "finding": "Noise: a focus app called Freedom, a payments firm, unrelated agencies.",
+      "method": "GET"
+    },
+    {
+      "n": 3,
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit\" linkedin.com/company/freedom-benefit",
+      "outcome": "partial",
+      "finding": "Target page is not indexed. Surfaced four similarly named insurance agencies in Ohio, Texas, North Carolina and New Jersey.",
+      "method": "GET"
+    },
+    {
+      "n": 4,
+      "stage": "extract",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit\" startup employee benefits founder CEO linkedin",
+      "outcome": "partial",
+      "finding": "A data aggregator lists an owner for the Ohio agency.",
+      "method": "GET"
+    },
+    {
+      "n": 5,
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit\" LinkedIn company about us followers",
+      "outcome": "miss",
+      "finding": "Returned other LinkedIn company pages with 'Freedom' in the name, not the target slug.",
+      "method": "GET"
+    },
+    {
+      "n": 6,
+      "stage": "extract",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit\" co-founder OR founder \"freedombenefit\"",
+      "outcome": "partial",
+      "finding": "Search snippets of the Texas agency's About page name two co-founders; an aggregator snippet repeats one as co-founder and president. Pages themselves not read at this step.",
+      "method": "GET"
+    },
+    {
+      "n": 7,
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://freedombenefit.com",
+      "outcome": "miss",
+      "finding": "The obvious domain redirects to a domain-for-sale page, so it does not belong to an operating company.",
+      "method": "GET"
+    },
+    {
+      "n": 8,
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "\"freedom-benefit\" linkedin company \"Freedom Benefit\" rocketreach OR zoominfo OR crunchbase OR apollo",
+      "outcome": "partial",
+      "finding": "Aggregator profiles for the Ohio and New Jersey agencies; none exposes a LinkedIn slug that matches the input.",
+      "method": "GET"
+    },
+    {
+      "n": 9,
+      "stage": "extract",
+      "tool": "WebSearch",
+      "target": "\"Freedom Benefit LLC\" OR \"Freedom Benefit Inc\" OR \"Freedom Benefit, Inc.\" founder",
+      "outcome": "partial",
+      "finding": "Search snippet of the Ohio agency's About page says who launched it in February 2017. An aggregator snippet names a founder for a fifth listing in Sparta, New Jersey.",
+      "method": "GET"
+    },
+    {
+      "n": 10,
+      "method": "GET",
+      "stage": "extract",
+      "tool": "WebFetch",
+      "target": "https://www.myfreedombenefits.com/about",
+      "outcome": "hit",
+      "finding": "Page read. Names the founder, who launched Freedom Benefits, LLC in February 2017, and lists two owners. Based in Napoleon, Ohio. The page carries no LinkedIn link, so it neither confirms nor rules out the input slug."
+    },
+    {
+      "n": 11,
+      "method": "GET",
+      "stage": "extract",
+      "tool": "WebFetch",
+      "target": "http://www.freedombenefitsolutions.com/aboutus.html",
+      "outcome": "blocked",
+      "finding": "The site's robots file could not be read, so the page was not fetched. Co-founder evidence for the Texas agency stays snippet-only."
+    },
+    {
+      "n": 12,
+      "method": "GET",
+      "stage": "resolve",
+      "tool": "OwnerBrowser",
+      "target": "https://www.linkedin.com/company/freedom-benefit/about/",
+      "outcome": "hit",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Owner read the public company page by hand in their own browser, About block only. Page name 'Freedom'; payroll, benefits and HR software; New York, NY; 2-10 employees; privately held; two associated members. The People tab and personal profiles were not opened. So the page is a software start-up, not an insurance agency. No tool fetched linkedin.com."
+    },
+    {
+      "n": 13,
+      "method": "GET",
+      "stage": "resolve",
+      "tool": "WebSearch",
+      "target": "(exact query not recorded) the LinkedIn page's description text",
+      "outcome": "partial",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Job listings describe the same product and an in-office New York team, and lead to freedom-hr.com. They refer to a CEO without naming them."
+    },
+    {
+      "n": 14,
+      "method": "GET",
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://freedom-hr.com/",
+      "outcome": "partial",
+      "finding": "Re-read by the agent on 4 Dec 2026. 'Payroll, benefits, & HR for free': all-in-one HR software for small businesses. Footer names Freedom Technology, Inc. No Freedom founder or team member is named; the only people on the page are customers quoted in testimonials (not recorded). No link to any LinkedIn page and no address. Demo and sign-up links were not opened. Fetched again through founder_finder/fetch.py; the body is stored in the cache.",
+      "text": "data/cache/ceb46acfae4dd70fc79b510f9e926104d493edcf0ea10cb5de08e3e888812c94",
+      "sha256": "ceb46acfae4dd70fc79b510f9e926104d493edcf0ea10cb5de08e3e888812c94",
+      "ms": 1294,
+      "bytes": 21503
+    },
+    {
+      "n": 15,
+      "method": "GET",
+      "stage": "resolve",
+      "tool": "WebFetch",
+      "target": "https://freedom-hr.com/terms-of-service",
+      "outcome": "hit",
+      "finding": "Re-read by the agent on 4 Dec 2026. Legal entity is Freedom Technology, Inc.; the terms are governed by the laws of the State of Delaware. No address and no person named. Fetched again through founder_finder/fetch.py; the body is stored in the cache.",
+      "text": "data/cache/04a652ae82ed2406169c1640ae362e7f3716dd362c71d0a5fb3b1a6c20c0954e",
+      "sha256": "04a652ae82ed2406169c1640ae362e7f3716dd362c71d0a5fb3b1a6c20c0954e",
+      "ms": 1053,
+      "bytes": 28681
+    },
+    {
+      "n": 16,
+      "method": "GET",
+      "stage": "discover",
+      "tool": "WebSearch",
+      "target": "(exact queries and URLs not recorded) funding and company-data listings for Freedom / Freedom Technology, Inc.",
+      "outcome": "partial",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Crunchbase lists a seed round led by Max Ventures and Four Cities Capital; its people section is behind a sign-in and was not opened. One data site gives a Newark, Delaware 'headquarters' that is a registered agent's address, not an office. No person named."
+    },
+    {
+      "n": 17,
+      "method": "GET",
+      "stage": "extract",
+      "tool": "GrokXSearch",
+      "target": "\"freedom-hr.com\", \"Freedom\" \"free payroll\", \"Freedom Technology, Inc.\" (24 queries via tools/grok_x_search.py, case 'freedom')",
+      "outcome": "partial",
+      "logged_from": "owner's notes (docs/Take-home notes (short).md); not performed or re-checked by the agent that wrote this entry",
+      "finding": "Owner-run Grok search of X. No post or bio names anyone at the company. Grok also reported three people as bookable on the company's Cal.com team page, without titles. Raw output (grok_x_results.json) is deliberately not committed, so the agent could not check it. The owner then read that Cal.com team page by hand: it is this company's page (team 'Freedom', free HR software, New York) but it showed no names. That hand read has no step of its own: its URL was not recorded, and cal.com is a booking host that the guardrail denies, so it is disclosed here and not passed off as a compliant step."
+    }
+  ],
+  "entities": [
+    {
+      "id": "freedom_hr_org",
+      "name": "Freedom (freedom-hr.com; Freedom Technology, Inc.)",
+      "signals": [
+        {
+          "type": "name_tagline_product_city_match",
+          "source": "https://freedom-hr.com/",
+          "step": 14,
+          "seen_in": "page",
+          "note": "LinkedIn page (step 12) and site agree on the name 'Freedom', the payroll-benefits-HR tagline and the product; job listings (step 13) put the team in New York. SOFT: neither page links to the other.",
+          "quotes": [
+            "Freedom Technology, Inc.",
+            "Payroll, benefits"
+          ]
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "name": "Liam Dorpalen-Barry",
+      "name_complete": true,
+      "role_type": "unknown",
+      "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+      "note": "Unverified lead. Could equally be sales or onboarding staff.",
+      "entity_id": "freedom_hr_org",
+      "evidence": [
+        {
+          "tier": "T6_first_party_implies_role",
+          "origin": "cal.com team page as reported by Grok",
+          "source": "https://cal.com/",
+          "step": 17,
+          "seen_in": "snippet",
+          "note": "Grok's report only. The owner's direct read of the page showed no names. Source is the host; the exact page URL was not recorded."
+        }
+      ],
+      "contra": [
+        {
+          "type": "not_confirmed_at_source",
+          "step": 17,
+          "note": "The owner read the Cal.com team page directly after Grok's report; it showed no names."
+        }
+      ]
+    },
+    {
+      "name": "Jeff Xing",
+      "name_complete": true,
+      "role_type": "unknown",
+      "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+      "note": "Unverified lead. Could equally be sales or onboarding staff.",
+      "entity_id": "freedom_hr_org",
+      "evidence": [
+        {
+          "tier": "T6_first_party_implies_role",
+          "origin": "cal.com team page as reported by Grok",
+          "source": "https://cal.com/",
+          "step": 17,
+          "seen_in": "snippet",
+          "note": "Grok's report only. The owner's direct read of the page showed no names. Source is the host; the exact page URL was not recorded."
+        }
+      ],
+      "contra": [
+        {
+          "type": "not_confirmed_at_source",
+          "step": 17,
+          "note": "The owner read the Cal.com team page directly after Grok's report; it showed no names."
+        }
+      ]
+    },
+    {
+      "name": "Alex Huang",
+      "name_complete": true,
+      "role_type": "unknown",
+      "role_claimed": "Not stated (reported as bookable on the company's team page, no title)",
+      "note": "Unverified lead. Could equally be sales or onboarding staff.",
+      "entity_id": "freedom_hr_org",
+      "evidence": [
+        {
+          "tier": "T6_first_party_implies_role",
+          "origin": "cal.com team page as reported by Grok",
+          "source": "https://cal.com/",
+          "step": 17,
+          "seen_in": "snippet",
+          "note": "Grok's report only. The owner's direct read of the page showed no names. Source is the host; the exact page URL was not recorded."
+        }
+      ],
+      "contra": [
+        {
+          "type": "not_confirmed_at_source",
+          "step": 17,
+          "note": "The owner read the Cal.com team page directly after Grok's report; it showed no names."
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "lookalikes": [
+    {
+      "name": "Freedom Benefits, LLC (Napoleon, Ohio)",
+      "url": "https://www.myfreedombenefits.com/about",
+      "similar": "Near-identical name (plural).",
+      "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+    },
+    {
+      "name": "Freedom Benefit Solutions, LLC (Montgomery, Texas)",
+      "url": "http://www.freedombenefitsolutions.com/aboutus.html",
+      "similar": "Contains the exact singular phrase.",
+      "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+    },
+    {
+      "name": "Freedom Benefits Source (Wake Forest, North Carolina)",
+      "url": "",
+      "similar": "Near-identical name.",
+      "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+    },
+    {
+      "name": "Freedom Benefits (Newport, New Jersey; freedombenefits.net)",
+      "url": "https://rocketreach.co/freedom-benefits-profile_b5d8483cf42e5382",
+      "similar": "Near-identical name (plural).",
+      "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+    },
+    {
+      "name": "Freedom Benefits Services (Sparta, New Jersey; may be the same business as the Newport listing)",
+      "url": "https://www.visualvisitor.com/companies/3624920/freedom_benefits_services",
+      "similar": "Near-identical name.",
+      "different": "Insurance agency. Ruled out at step 12: the input page is a New York HR-software start-up."
+    },
+    {
+      "name": "FreedomCare Benefits (Las Vegas)",
+      "url": "https://www.linkedin.com/company/freedomcare-benefits",
+      "similar": "Benefits company with 'Freedom' in the name and its own LinkedIn page.",
+      "different": "Different slug and name; ruled out as the input."
+    },
+    {
+      "name": "Freedom (freedom.to)",
+      "url": "https://freedom.to",
+      "similar": "Same one-word name 'Freedom'; has publicly named founders.",
+      "different": "Distraction-blocking app based in North Carolina; different product and city."
+    },
+    {
+      "name": "Freedom HR Solutions (Las Vegas)",
+      "url": "",
+      "similar": "'Freedom' plus HR.",
+      "different": "A consultancy in Las Vegas, not a New York software company."
+    },
+    {
+      "name": "Freedom Technologies (more than one company)",
+      "url": "",
+      "similar": "Close to the legal name Freedom Technology, Inc.",
+      "different": "Different legal names and businesses; none operates freedom-hr.com."
+    }
+  ],
+  "open_routes": [
+    {
+      "route": "Licensed company-data provider returning the page's website field and associated members by slug",
+      "origin": "linkedin_page",
+      "needs_human": false,
+      "needs_paid": true,
+      "stages": [
+        {
+          "what": "provider has the page and its fields",
+          "p": 0.85
+        },
+        {
+          "what": "a founder or officer is among the two associated members, with a title",
+          "p": 0.75
+        }
+      ],
+      "why": "The page shows two associated members that were deliberately not opened by hand. A provider returns them without a profile view."
+    },
+    {
+      "route": "Delaware and New York registry lookup for Freedom Technology, Inc.",
+      "origin": "state_registry",
+      "needs_human": true,
+      "stages": [
+        {
+          "what": "a record for the right Freedom Technology, Inc. is found",
+          "p": 0.7
+        },
+        {
+          "what": "it names an officer (Delaware does not; New York sometimes names the chief executive)",
+          "p": 0.5
+        }
+      ],
+      "why": "Still open. Would also turn the soft company link into a hard one."
+    },
+    {
+      "route": "Investor portfolio pages or press on the seed round (Max Ventures, Four Cities Capital)",
+      "origin": "press",
+      "needs_human": false,
+      "stages": [
+        {
+          "what": "an announcement names the founders",
+          "p": 0.4
+        }
+      ],
+      "why": "Seed announcements usually name founders, but none surfaced in the searches so far."
+    }
+  ],
+  "correlation_discount": 0.1,
+  "input_source_read": true,
+  "schema_version": 2,
+  "hypotheses": [
+    {
+      "statement": "The LinkedIn page and freedom-hr.com (Freedom Technology, Inc.) are the same company",
+      "probability": 0.85,
+      "status": "owner's judgement; soft link",
+      "steps": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "for": "Same name, tagline, product and city; job listings bridge the two.",
+      "against": "Neither page links to the other; 'Freedom' is a very common name.",
+      "test": "A licensed company-data lookup of the slug's website field, or a registry record tying the name to the site."
+    },
+    {
+      "statement": "Liam Dorpalen-Barry is a founder or officer of this company",
+      "probability": 0.45,
+      "status": "owner's judgement; unverified",
+      "steps": [
+        17
+      ],
+      "for": "Reported by Grok as bookable on the company's team page.",
+      "against": "The direct read of that page showed no names; no title; nothing found names Freedom beside this person.",
+      "test": "Registry officer record for Freedom Technology, Inc., or an investor or press announcement naming the founders."
+    },
+    {
+      "statement": "Jeff Xing is a founder or officer of this company",
+      "probability": 0.25,
+      "status": "owner's judgement; unverified",
+      "steps": [
+        17
+      ],
+      "for": "Reported by Grok as bookable on the company's team page.",
+      "against": "Not confirmed at source; could be sales or onboarding staff.",
+      "test": "As above."
+    },
+    {
+      "statement": "Alex Huang is a founder or officer of this company",
+      "probability": 0.25,
+      "status": "owner's judgement; unverified",
+      "steps": [
+        17
+      ],
+      "for": "Reported by Grok as bookable on the company's team page.",
+      "against": "Not confirmed at source; could be sales or onboarding staff.",
+      "test": "As above."
+    }
+  ]
+}
